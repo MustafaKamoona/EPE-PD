@@ -105,20 +105,23 @@ EPE-PD makes this question precise and testable.
 A cell $i$ is characterized at reference performance tests by the normalized capacity, pulse
 resistance, and energy,
 
-$$
-\mathbf{y}_i(t) = \left[q_i(t),\ r_i(t),\ e_i(t)\right]^\top
-= \left[\frac{Q_i(t)}{Q_\mathrm{ref}},\ \frac{R_i(t)}{R_\mathrm{ref}},\ \frac{E_i(t)}{E_\mathrm{ref}}\right]^\top .
-$$
+```math
+\mathbf{y}_i(t) = \left[q_i(t),\,r_i(t),\,e_i(t)\right]^\top
+= \left[\frac{Q_i(t)}{Q_{\mathrm{ref}}},\,\frac{R_i(t)}{R_{\mathrm{ref}}},\,\frac{E_i(t)}{E_{\mathrm{ref}}}\right]^\top .
+```
 
 For a prediction origin $t_i$, elapsed time $\tau \ge 0$, and common future protocol $u$, the changes
 since the origin are $\Delta\mathbf{y}_i(\tau;u) = \mathbf{y}_i(t_i+\tau;u) - \mathbf{y}_i(t_i)$. The
 **incremental** and **absolute** prognostic divergences of cells $i$ and $j$ are
 
-$$
-D_{\mathrm{inc},ij}(\tau;u) = \left\lVert \mathbf{W}\left[\Delta\mathbf{y}_i(\tau;u) - \Delta\mathbf{y}_j(\tau;u)\right]\right\rVert_\infty ,
-\qquad
-D_{\mathrm{abs},ij}(\tau;u) = \left\lVert \mathbf{W}\left[\mathbf{y}_i(t_i+\tau;u) - \mathbf{y}_j(t_j+\tau;u)\right]\right\rVert_\infty ,
-$$
+```math
+\begin{aligned}
+D_{\mathrm{inc},ij}(\tau;u)
+&= \left\lVert \mathbf{W}\left[\Delta\mathbf{y}_i(\tau;u) - \Delta\mathbf{y}_j(\tau;u)\right]\right\rVert_\infty ,\\
+D_{\mathrm{abs},ij}(\tau;u)
+&= \left\lVert \mathbf{W}\left[\mathbf{y}_i(t_i+\tau;u) - \mathbf{y}_j(t_j+\tau;u)\right]\right\rVert_\infty ,
+\end{aligned}
+```
 
 with $\mathbf{W} = \mathrm{diag}(1/s_q,\ 1/s_r,\ 1/s_e)$ and application tolerances
 $\mathbf{s} = [0.01,\ 0.05,\ 0.01]$ (1 % of the reference capacity and energy, 5 % of the reference
@@ -126,31 +129,32 @@ resistance). $D = 1$ means that the difference in at least one quantity reaches 
 Incremental divergence measures agreement in *subsequent degradation*; absolute divergence measures
 agreement in *performance*. By the triangle inequality,
 
-$$
-\left| D_\mathrm{abs}(\tau) - D_\mathrm{inc}(\tau) \right| \le D_\mathrm{abs}(0),
-$$
+```math
+\left| D_{\mathrm{abs}}(\tau) - D_{\mathrm{inc}}(\tau) \right| \le D_{\mathrm{abs}}(0),
+```
 
 so absolute equivalence within $\varepsilon$ implies incremental equivalence within $2\varepsilon$.
 
 ### Predictive equivalence, robust divergence, and the equivalence horizon
 
-$$
-D_{\mathrm{inc,max},ij}(H;u) = \sup_{0\le\tau\le H} D_{\mathrm{inc},ij}(\tau;u),
-\qquad
-D_{\mathrm{rob},ij}(H) = \sup_{u\in\mathcal{U}} D_{\mathrm{inc,max},ij}(H;u).
-$$
+```math
+\begin{aligned}
+D_{\mathrm{inc,max},ij}(H;u) &= \sup_{0\le\tau\le H} D_{\mathrm{inc},ij}(\tau;u),\\
+D_{\mathrm{rob},ij}(H) &= \sup_{u\in\mathcal{U}} D_{\mathrm{inc,max},ij}(H;u).
+\end{aligned}
+```
 
 Cells $i$ and $j$ are **predictively equivalent** under $u$ when $D_{\mathrm{inc,max},ij}(H;u)\le\varepsilon$,
 and robustly equivalent over the protocol family $\mathcal{U}$ when $D_{\mathrm{rob},ij}(H)\le\varepsilon$.
 The **equivalence horizon** and its population summaries are
 
-$$
-T_{\varepsilon,ij}(u) = \inf\{\tau\ge 0 : D_{\mathrm{inc},ij}(\tau;u) > \varepsilon\},
-\qquad
-S_\varepsilon(\tau) = P(T_\varepsilon > \tau),
-\qquad
-\mathrm{RMST}_H = \int_0^H S_\varepsilon(\tau)\,\mathrm{d}\tau .
-$$
+```math
+\begin{aligned}
+T_{\varepsilon,ij}(u) &= \inf\lbrace \tau\ge 0 : D_{\mathrm{inc},ij}(\tau;u) > \varepsilon \rbrace,\\
+S_\varepsilon(\tau) &= P(T_\varepsilon > \tau),\\
+\mathrm{RMST}_H &= \int_0^H S_\varepsilon(\tau)\,\mathrm{d}\tau .
+\end{aligned}
+```
 
 A horizon without an observed exceedance is right-censored at the end of the common observation
 window. For trajectories interpolated linearly between tests, the divergence is convex on every
@@ -163,22 +167,25 @@ At information level $L$ (L1 capacity; L2 adds resistance; L3 adds voltage featu
 degradation modes; H is capacity plus usage history; L4+H combines both), the states that the
 diagnostics $\mathbf{z}_L$ cannot distinguish from a target $x^\ast$ form the feasible set
 
-$$
-\mathcal{F}_L(x^\ast) = \left\{ x\in\mathcal{X} : \left| z_{L,k}(x) - z_{L,k}(x^\ast) \right| \le \kappa\,\sigma_k,\ k = 1,\dots,m_L \right\},
-\qquad \kappa = 3\sqrt{2},
-$$
+```math
+\begin{aligned}
+\mathcal{F}_L(x^\ast) &= \left\lbrace x\in\mathcal{X} :
+\left| z_{L,k}(x) - z_{L,k}(x^\ast) \right| \le \kappa\,\sigma_k,\quad k=1,\dots,m_L \right\rbrace,\\
+\kappa &= 3\sqrt{2},
+\end{aligned}
+```
 
 with the prognostic diameter, the probability of equivalence, and the predictive ambiguity
 
-$$
-\Gamma_L(x^\ast) = \sup_{x,x'\in\mathcal{F}_L(x^\ast)} D_{\mathrm{rob},xx'}(H),
-\qquad
-P_L^\mathrm{equiv}(x^\ast) = P\left[ D_{\mathrm{rob},xx^\ast}(H) \le \varepsilon \mid x\in\mathcal{F}_L(x^\ast)\setminus\{x^\ast\} \right],
-\qquad
-A_L = 1 - P_L^\mathrm{equiv}.
-$$
+```math
+\begin{aligned}
+\Gamma_L(x^\ast) &= \sup_{x,x'\in\mathcal{F}_L(x^\ast)} D_{\mathrm{rob},xx'}(H),\\
+P_L^{\mathrm{equiv}}(x^\ast) &= P\left[ D_{\mathrm{rob},xx^\ast}(H) \le \varepsilon \mid x\in\mathcal{F}_L(x^\ast)\setminus\lbrace x^\ast \rbrace \right],\\
+A_L &= 1 - P_L^{\mathrm{equiv}}.
+\end{aligned}
+```
 
-Additional diagnostics give nested feasible sets and cannot increase $\Gamma_L$, but $P_L^\mathrm{equiv}$
+Additional diagnostics give nested feasible sets and cannot increase $\Gamma_L$, but $P_L^{\mathrm{equiv}}$
 need not increase.
 
 ### Counterfactual attribution
@@ -187,13 +194,14 @@ For a matched origin pair, the observable state $O$ (measured electrode state) a
 (history-dependent passivation and kinetic state reconstructed by the model) are exchanged between the
 two cells. The two-factor Shapley values of the divergence $f_{OK}$ are
 
-$$
-\phi_O = \tfrac{1}{2}\left[f_O + (f_{OK} - f_K)\right],
-\qquad
-\phi_K = \tfrac{1}{2}\left[f_K + (f_{OK} - f_O)\right],
-$$
+```math
+\begin{aligned}
+\phi_O &= \tfrac{1}{2}\left[f_O + (f_{OK} - f_K)\right],\\
+\phi_K &= \tfrac{1}{2}\left[f_K + (f_{OK} - f_O)\right],
+\end{aligned}
+```
 
-averaged over both base cells. The latent share is $\sum w\,\phi_K / \sum w\,f_{OK}$, with each
+averaged over both base cells. The latent share is $`\sum w\,\phi_K / \sum w\,f_{OK}`$, with each
 physical cell pair weighted equally. The attribution describes the model, not a unique physical
 partition of the degradation mechanisms.
 
@@ -338,7 +346,7 @@ measurement noise.*
 
 **Equivalence horizons** (Kaplan-Meier, each physical cell pair weighted equally; $\varepsilon = 1$).
 
-| Design | Cell pairs (origin pairs) | $S(100\,\mathrm{d})$ | $S(200\,\mathrm{d})$ | $\mathrm{RMST}_{200}$ (d) |
+| Design | Cell pairs (origin pairs) | $`S(100\,\mathrm{d})`$ | $`S(200\,\mathrm{d})`$ | $\mathrm{RMST}_{200}$ (d) |
 | --- | --- | --- | --- | --- |
 | Measured: Oxford replicates | 25 (25) | 0.68 [0.32, 1.00] | 0.56 | 148 [100, 191] |
 | Measured: Oxford same protocol, shifted origin | 26 (119) | 0.65 [0.34, 0.92] | 0.52 | 137 [79, 181] |
@@ -363,10 +371,10 @@ All tables are regenerated by stage `s23` in [`Tables/`](Tables) (CSV and LaTeX;
 
 - **Observation model.** The SPM-R model reproduced held-out C/2 discharge curves with a median RMSE of
   44 mV (70 mV for an OCV-R model).
-- **Degradation model.** Leave-one-group-out RMSEs of 1.15 (LLI), 1.07 (LAM$_\mathrm{PE}$), and 2.06 pp
-  (LAM$_\mathrm{NE}$), and 2.54 pp for the capacity change (12.75 pp for persistence). Including SEI
+- **Degradation model.** Leave-one-group-out RMSEs of 1.15 (LLI), 1.07 ($`\mathrm{LAM}_{\mathrm{PE}}`$), and 2.06 pp
+  ($`\mathrm{LAM}_{\mathrm{NE}}`$), and 2.54 pp for the capacity change (12.75 pp for persistence). Including SEI
   renewal reduced the mean mode RMSE from 1.56 to 1.43 pp; the state-based resistance law gave
-  15.4 % of $R_\mathrm{ref}$ (56.6 % for persistence). A gradient-boosted model was more accurate within
+  15.4 % of $R_{\mathrm{ref}}$ (56.6 % for persistence). A gradient-boosted model was more accurate within
   the training range (1.88 pp) but less accurate when extrapolating in time (5.64 versus 2.36 pp).
 - **Uncertainty propagation.** Parameter bootstrap, cell-to-cell kinetic heterogeneity, and
   co-test-correlated measurement noise; vertex bootstrap over cells for every reported interval; paired
@@ -377,7 +385,7 @@ All tables are regenerated by stage `s23` in [`Tables/`](Tables) (CSV and LaTeX;
 - **Global sensitivity.** Saltelli sampling with 29 inputs and 1,024 base samples (31,744 model
   evaluations) for first-order and total Sobol indices.
 - **Robustness.** Tolerances, norm, matching window, model structure, resistance law, and graphite
-  lithiation fraction; the share of counterfactual pairs with $D_\mathrm{rob}(200\,\mathrm{d}) > 1$ ranged
+  lithiation fraction; the share of counterfactual pairs with $`D_{\mathrm{rob}}(200\,\mathrm{d}) > 1`$ ranged
   from 0.04 to 0.29 across these model variants (0.07 for the selected model).
 
 ## Installation
