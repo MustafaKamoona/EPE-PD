@@ -41,21 +41,31 @@ python -m pip install -r requirements.txt
 
 ### Restoring the archived results
 
+The [EPE-PD dataset on Zenodo](https://doi.org/10.5281/zenodo.25856827) has record ID `25856827`.
+Run the commands from the repository root. Choose one of the two ways to restore the files.
+
+**Download from Zenodo.** Once the data record is public, the following command downloads the
+record files and checks them against Zenodo's MD5 checksums.
+
 ```bash
-python Code/scripts/fetch_results.py --record <zenodo-record-id>
-# or, with the record files downloaded by hand into a folder:
-python Code/scripts/fetch_results.py --from path/to/folder
-# later, to check the restored files again:
-python Code/scripts/fetch_results.py --verify
+python Code/scripts/fetch_results.py --record 25856827
 ```
 
-The script works in four steps:
+**Use local files.** Put both ZIP archives and `MANIFEST.csv` in one folder. Replace the example
+path with that folder.
 
-1. It downloads the files of the record and checks the MD5 sums published by Zenodo.
-2. It extracts both archives into the repository root. Existing files are kept unless
-   `--overwrite` is given.
-3. It checks every file against the SHA-256 checksums in `MANIFEST.csv`.
-4. It returns a nonzero exit code if a file is missing or differs.
+```bash
+python Code/scripts/fetch_results.py --from "path/to/downloaded/files"
+```
+
+Both options extract the archives and check each file against its SHA-256 checksum in
+`MANIFEST.csv`. Existing files are kept unless you specify `--overwrite`. A missing or changed
+file produces a nonzero exit code. To check the restored files again without downloading them,
+run the following command.
+
+```bash
+python Code/scripts/fetch_results.py --verify
+```
 
 The script always extracts into the repository root. If you set `EPEPD_RESULTS`, move `Results/`
 to that location afterwards.

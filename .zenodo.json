@@ -1,6 +1,6 @@
 {
   "title": "EPE-PD: Electrochemical Predictive Equivalence and Prognostic Divergence",
-  "description": "<p>A reproducible Python framework for electrochemical predictive equivalence, prognostic divergence, and uncertainty quantification in lithium-ion batteries.</p><p>EPE-PD defines when two cells remain equivalent for their future use and provides the following components:</p><ul><li>estimation of censored equivalence horizons with survival analysis;</li><li>comparison of electrochemical states at matched capacity;</li><li>simulation of counterfactual divergence with a reduced-order degradation model;</li><li>attribution of divergence to observable and latent state components;</li><li>quantification of measurement-dependent predictive ambiguity in a 200,000-member virtual population;</li><li>calibration of prediction bands on held-out cells;</li><li>a benchmark of divergence scores without information leakage.</li></ul><p>The release contains the following parts:</p><ul><li>the Python package;</li><li>the 27 analysis stages;</li><li>unit tests and independent verification scripts;</li><li>a figure-production notebook;</li><li>the figures and tables of the results.</li></ul><p>It is demonstrated on the public Oxford, Bayreuth, and Stanford battery aging datasets, which are not redistributed. The numerical results, model parameters, and processed data are archived in a separate Zenodo research data record.</p>",
+  "description": "<p>A reproducible Python framework for electrochemical predictive equivalence, prognostic divergence, and uncertainty quantification in lithium-ion batteries.</p><p>EPE-PD defines when two cells remain equivalent for their future use and provides the following components:</p><ul><li>estimation of censored equivalence horizons with survival analysis;</li><li>comparison of electrochemical states at matched capacity;</li><li>simulation of counterfactual divergence with a reduced-order degradation model;</li><li>attribution of divergence to observable and latent state components;</li><li>quantification of measurement-dependent predictive ambiguity in a 200,000-member virtual population;</li><li>calibration of prediction bands on held-out cells;</li><li>a benchmark of divergence scores without information leakage.</li></ul><p>The release contains the following parts:</p><ul><li>the Python package;</li><li>the 27 analysis stages;</li><li>unit tests and independent verification scripts;</li><li>a figure-production notebook;</li><li>the figures and tables of the results.</li></ul><p>It is demonstrated on the public Oxford, Bayreuth, and Stanford battery aging datasets, which are not redistributed. The companion dataset includes numerical results, calibrated model parameters, and processed measurements (<a href=\"https://doi.org/10.5281/zenodo.25856827\">Zenodo DOI 10.5281/zenodo.25856827</a>).</p>",
   "upload_type": "software",
   "version": "1.0.0",
   "license": "mit",
@@ -27,6 +27,12 @@
     "reproducible research"
   ],
   "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25856827",
+      "relation": "isSupplementedBy",
+      "scheme": "doi",
+      "resource_type": "dataset"
+    },
     {
       "identifier": "10.5287/bodleian:v0ervBv6p",
       "relation": "references",

@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: >-
-  If you use this software, please cite it as below. Please also cite the
-  original datasets listed under references.
+  Cite EPE-PD when you use this software. Cite the companion dataset if you use its
+  processed data or numerical results. Cite the original datasets that support your work.
 type: software
 title: "EPE-PD: Electrochemical Predictive Equivalence and Prognostic Divergence"
 abstract: >-
@@ -39,6 +39,18 @@ keywords:
   - Shapley attribution
   - reproducible research
 references:
+  - type: data
+    title: "EPE-PD: Processed Data and Results for Electrochemical Predictive Equivalence and Prognostic Divergence in Lithium-Ion Batteries"
+    authors:
+      - family-names: Kamoona
+        given-names: Mustafa A.
+        affiliation: Universidad de Sevilla
+        orcid: "https://orcid.org/0000-0002-2873-6218"
+    version: "1.0.0"
+    publisher:
+      name: Zenodo
+    year: 2027
+    doi: 10.5281/zenodo.25856827
   - type: data
     title: Path Dependent Battery Degradation Dataset Part 1
     authors:
@@ -90,12 +102,12 @@ references:
       Calendar and cycle aging dataset for lithium-ion batteries with
       multi-SOC electrochemical impedance spectroscopy measurements
     authors:
+      - family-names: Khan
+        given-names: Muhammad Aadil
       - family-names: Chu
         given-names: Colin
       - family-names: Onori
         given-names: Simona
-      - family-names: Khan
-        given-names: Muhammad Aadil
     publisher:
       name: OSF
     year: 2025

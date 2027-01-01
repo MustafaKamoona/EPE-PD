@@ -1,12 +1,17 @@
-# EPE-PD research data, version {version}
+# EPE-PD: Processed Data and Results for Electrochemical Predictive Equivalence and Prognostic Divergence in Lithium-Ion Batteries
 
-Numerical results, calibrated model parameters, and processed experimental data of the EPE-PD
-framework (electrochemical predictive equivalence and prognostic divergence of lithium-ion cells).
-The record is the data companion of the EPE-PD research software, version {version}. Together they
-let you regenerate every reported number, figure, and table without repeating the simulation campaign.
+**Mustafa A. Kamoona** · Universidad de Sevilla · [ORCID 0000-0002-2873-6218](https://orcid.org/0000-0002-2873-6218)
 
-The software (source code, documentation, figures, and tables) is archived separately as the EPE-PD
-software record; see "Related records" below.
+| Record | Details |
+| --- | --- |
+| Version | {version} |
+| Data DOI | <https://doi.org/{data_doi}> |
+| Source code | <https://github.com/MustafaKamoona/EPE-PD> |
+
+This dataset contains processed battery measurements, calibrated model parameters, and numerical
+results. Use it with EPE-PD version {version} to verify reported values and regenerate the tables
+and figures without repeating the simulations. See [Related records](#related-records) for the
+archived software.
 
 ## Contents
 
@@ -17,22 +22,24 @@ software record; see "Related records" below.
 | `MANIFEST.csv` | one row per archived file: archive, path, size, SHA-256, producing stage, stage description, source dataset, license, format |
 | `DATA_DICTIONARY.csv` | one row per column of every table (data type, rows, missing values, numeric range, example value); shape and type of arrays; keys of JSON files |
 | `LICENSES.md` | licenses of the archived files and attribution of the source datasets |
-| `SHA256SUMS.txt` | SHA-256 checksums of all files of this record |
+| `SHA256SUMS.txt` | SHA-256 checksums of the other six files in the record |
 
 ## Restoring the results
 
-1. Obtain the EPE-PD software, version {version}, from <https://github.com/MustafaKamoona/EPE-PD> or
-   its Zenodo software record, and install it (see its README).
-2. From the root of the software repository, run either
+1. Install [EPE-PD version {version}](https://doi.org/{software_doi}) using the software README.
+2. From the repository root, run one of the following commands. The first downloads the data
+   from Zenodo. For the second, replace the path with the folder containing the two ZIP archives
+   and `MANIFEST.csv`.
 
    ```bash
-   python Code/scripts/fetch_results.py --record {data_record_id}      # download from this record
-   python Code/scripts/fetch_results.py --from <download-folder>  # files downloaded by hand
+   python Code/scripts/fetch_results.py --record {data_record_id}
+   # For files already downloaded
+   python Code/scripts/fetch_results.py --from "path/to/downloaded/files"
    ```
 
-   The script extracts both archives into the repository root (`Results/`, `Models/`, `Data/`) and
-   checks every file against `MANIFEST.csv`. You can also unzip the archives by hand into the
-   repository root; the paths inside the archives are relative to it.
+   Both commands restore `Results/`, `Models/Parameters/`, and `Data/` and verify the extracted
+   files against the SHA-256 checksums in `MANIFEST.csv`.
+
 3. Regenerate the figure data, the tables, and the figures without simulation:
 
    ```bash
@@ -40,7 +47,8 @@ software record; see "Related records" below.
    python Code/scripts/verify_key_results.py
    ```
 
-   The notebook `EPE-PD_Figures_Production.ipynb` regenerates each figure from `Results/` alone.
+   To edit an individual figure, open `EPE-PD_Figures_Production.ipynb` and run the setup cell
+   followed by the corresponding figure cell.
 
 ## Organization of `Results/`
 
@@ -117,8 +125,8 @@ All other outputs of the pipeline are included.
 
 ## Related records
 
-- This record (EPE-PD research data, version {version}): <https://doi.org/{data_doi}>.
-- EPE-PD software, version {version}: source code at <https://github.com/MustafaKamoona/EPE-PD>;
-  Zenodo software record <https://doi.org/{software_doi}> (all versions:
-  <https://doi.org/{software_concept_doi}>).
+- [EPE-PD data, version {version}](https://doi.org/{data_doi})
+- [EPE-PD software, version {version}](https://doi.org/{software_doi})
+- [All versions of the software](https://doi.org/{software_concept_doi})
+- [Source code and documentation](https://github.com/MustafaKamoona/EPE-PD)
 - Third-party source datasets: see `LICENSES.md`.

@@ -13,14 +13,14 @@ column.
 | Files derived only from the Bayreuth dataset | {n_bayreuth} | Creative Commons Attribution 4.0 International (CC BY 4.0), <https://creativecommons.org/licenses/by/4.0/> |
 | Files derived only from the Stanford dataset | {n_stanford} | Creative Commons Attribution 4.0 International (CC BY 4.0), <https://creativecommons.org/licenses/by/4.0/> |
 
-The Oxford dataset is published under the ODbL v1.0. That license requires adapted databases that are
-shared publicly to be offered under the ODbL as well; the Oxford-derived files of this record are
-therefore released under it. Any individual contents of the Oxford database are additionally subject
-to the Database Contents License, as stated in the ODbL.
+The University of Oxford distributes the three source databases under ODbL 1.0. This record
+uses ODbL 1.0 for the Oxford-derived data identified in `MANIFEST.csv`. Rights in individual
+items may differ from rights in the database. See [Section 2.4 of the ODbL](https://opendatacommons.org/licenses/odbl/1-0/)
+and the original records below.
 
-The Bayreuth and Stanford datasets are published under CC BY 4.0. Their derived files are released
-under the same license; the Bayreuth and Stanford values contained in the eight cross-dataset
-summaries remain available under CC BY 4.0 with attribution to their creators.
+The Bayreuth and Stanford datasets and the files derived solely from them are distributed
+under CC BY 4.0. Bayreuth and Stanford values in the eight cross-dataset summaries retain
+their original CC BY 4.0 attribution terms.
 
 ## Ownership of the source measurements
 
@@ -29,10 +29,13 @@ remain the work of the dataset creators, and the licenses of the source datasets
 them. This record does not claim ownership of them. The licenses stated above cover the adaptation of
 the source data and the original results of the EPE-PD study.
 
-When you use these files, cite this record and the source datasets below. Reuse of the Oxford-derived
-files must keep the ODbL notices, and adapted databases that you share publicly must be offered under
-the ODbL v1.0. A suitable notice is: "Contains information from the Path Dependent Battery Degradation
-Dataset, Parts 1-3 (University of Oxford), which is made available under the ODbL v1.0."
+Cite this record and the relevant source datasets. Retain the applicable attribution and
+license notices. When sharing a derivative database publicly, follow the share-alike terms
+in [Section 4.4 of the ODbL](https://opendatacommons.org/licenses/odbl/1-0/). For work that
+uses the Oxford data, an example attribution is given below.
+
+> Contains information from the Path Dependent Battery Degradation Dataset, Parts 1–3
+> (University of Oxford), made available under the [Open Database License 1.0](https://opendatacommons.org/licenses/odbl/1-0/).
 
 ## Source datasets
 
@@ -58,7 +61,7 @@ Dataset, Parts 1-3 (University of Oxford), which is made available under the ODb
 
 **Stanford Calendar and Cycle Aging Dataset with multi-SOC impedance**, Stanford University. License: CC BY 4.0.
 
-- C. Chu, S. Onori, M. A. Khan, Calendar and cycle aging dataset for lithium-ion batteries with
+- M. A. Khan, C. Chu, S. Onori, Calendar and cycle aging dataset for lithium-ion batteries with
   multi-SOC electrochemical impedance spectroscopy measurements (dataset), OSF, 2025.
   <https://doi.org/10.17605/OSF.IO/J2SN4>
 - Related article: M. A. Khan, C. Chu, S. Onori, Calendar and cycle aging dataset for lithium-ion

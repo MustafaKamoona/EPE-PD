@@ -6,8 +6,8 @@ EPE-PD uses two kinds of data, which are distributed separately. [Back to the RE
 | --- | --- | --- |
 | Content | raw measurements of the Oxford, Bayreuth, and Stanford aging studies | processed data, numerical results, model parameters, virtual population, figure and table source data |
 | Producer | the original data publishers | this study (EPE-PD pipeline, version 1.0.0) |
-| Where | the publishers' repositories (DOIs below) | Zenodo research data record of EPE-PD |
-| In this repository | no (only a README and a SHA-256 manifest in `All_Data/`) | no (`Results/` and `Data/` are restored with `Code/scripts/fetch_results.py`) |
+| Where | the publishers' repositories (DOIs below) | [Zenodo dataset 10.5281/zenodo.25856827](https://doi.org/10.5281/zenodo.25856827) |
+| In this repository | no (only a README and a SHA-256 manifest in `All_Data/`) | `Models/Parameters/` is included. Restore `Results/` and `Data/` using `Code/scripts/fetch_results.py`. |
 | License | ODbL 1.0 (Oxford), CC BY 4.0 (Bayreuth, Stanford) | ODbL 1.0 for the 222 files derived wholly or partly from the Oxford dataset; CC BY 4.0 for the 49 files derived only from the Bayreuth or Stanford dataset (per-file list in the record's `MANIFEST.csv`) |
 
 The figures (`Figures/`) and tables (`Tables/`) are included in this repository.
@@ -39,7 +39,12 @@ and do not need to be unpacked. To keep the raw data in another location, set `E
 
 ## EPE-PD research data record
 
-The record contains the following files:
+[EPE-PD: Processed Data and Results for Electrochemical Predictive Equivalence and Prognostic Divergence in Lithium-Ion Batteries](https://doi.org/10.5281/zenodo.25856827)
+(version 1.0.0) has Zenodo record ID `25856827`. Use this DOI when citing the data.
+The [reproduction guide](REPRODUCIBILITY.md#restoring-the-archived-results) covers both
+direct downloads after publication and restoration from local files.
+
+The record contains the following files.
 
 | File | Content |
 | --- | --- |
@@ -73,13 +78,10 @@ derived from in the `source_dataset` column:
 | derived only from the Bayreuth dataset | 34 | CC BY 4.0 |
 | derived only from the Stanford dataset | 15 | CC BY 4.0 |
 
-The Oxford dataset is published under the ODbL 1.0, which requires adapted databases that are shared
-publicly to be offered under the same license. The Bayreuth and Stanford datasets are published under
-CC BY 4.0, which requires attribution. The record's `LICENSES.md` gives the full attribution of each
-source dataset and lists the changes made to the source data. The processed files contain
-measurements extracted from these datasets; the measurements remain the work of the dataset creators,
-and the licenses of the source datasets continue to apply to them. The calibrated model parameters in
-[`Models/Parameters/`](../Models/Parameters) of this repository are also released under the ODbL 1.0.
+The data record maps each file to its source and license in `MANIFEST.csv`. See `LICENSES.md`
+in the record for attribution and a description of how the measurements were processed.
+The source measurements remain the work of their creators. The calibrated model parameters in
+[`Models/Parameters/`](../Models/Parameters) are also distributed under ODbL 1.0.
 
 ## Data processing
 
