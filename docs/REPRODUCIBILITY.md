@@ -44,8 +44,8 @@ python -m pip install -r requirements.txt
 The [EPE-PD dataset on Zenodo](https://doi.org/10.5281/zenodo.25856827) has record ID `25856827`.
 Run the commands from the repository root. Choose one of the two ways to restore the files.
 
-**Download from Zenodo.** Once the data record is public, the following command downloads the
-record files and checks them against Zenodo's MD5 checksums.
+**Download from Zenodo.** This command downloads the files and verifies their MD5 checksums
+against the values published by Zenodo.
 
 ```bash
 python Code/scripts/fetch_results.py --record 25856827

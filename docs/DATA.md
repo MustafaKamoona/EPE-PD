@@ -42,7 +42,7 @@ and do not need to be unpacked. To keep the raw data in another location, set `E
 [EPE-PD: Processed Data and Results for Electrochemical Predictive Equivalence and Prognostic Divergence in Lithium-Ion Batteries](https://doi.org/10.5281/zenodo.25856827)
 (version 1.0.0) has Zenodo record ID `25856827`. Use this DOI when citing the data.
 The [reproduction guide](REPRODUCIBILITY.md#restoring-the-archived-results) covers both
-direct downloads after publication and restoration from local files.
+direct downloads from Zenodo and restoration from local files.
 
 The record contains the following files.
 

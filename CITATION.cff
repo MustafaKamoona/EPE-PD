@@ -22,6 +22,8 @@ authors:
     affiliation: Universidad de Sevilla
     orcid: "https://orcid.org/0000-0002-2873-6218"
 version: 1.0.0
+date-released: "2027-01-01"
+doi: 10.5281/zenodo.25857209
 license: MIT
 repository-code: "https://github.com/MustafaKamoona/EPE-PD"
 url: "https://github.com/MustafaKamoona/EPE-PD"
