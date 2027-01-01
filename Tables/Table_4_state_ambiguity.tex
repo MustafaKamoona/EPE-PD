@@ -1,0 +1,27 @@
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\caption{Electrochemical state ambiguity at matched capacity in three datasets (measured).}
+\label{tab:ambiguity}
+\begin{tabular}{lrrr}
+\toprule
+Dataset: design & \makecell[rb]{Pairs \\ (cell pairs)} & \makecell[rb]{Non-equivalent (\%) \\ L2} & \makecell[rb]{Non-equivalent (\%) \\ L4 or all} \\
+\midrule
+\multicolumn{4}{l}{\textit{Oxford (L2: resistance; L4: + voltage features, modes; complete case)}} \\
+all matched pairs & 1095 (342) & 89 [82, 94] & 92 [85, 97] \\
+same protocol & 127 (26) & 54 [29, 78] & 56 [30, 81] \\
+same duty, other period & 124 (33) & 84 [52, 96] & 91 [62, 100] \\
+different protocol & 844 (283) & 95 [91, 98] & 98 [95, 100] \\
+\multicolumn{4}{l}{\textit{Stanford (impedance resistances at matched SOH, 19 cells)}} \\
+50 and 100 \% SoC (primary) & 204 & -- & 9 [2, 20] \\
+0, 50 and 100 \% SoC & 204 & -- & 16 [5, 30] \\
+25, 50, 75 and 100 \% SoC & 204 & -- & 26 [12, 41] \\
+all five SoC levels & 204 & -- & 30 [15, 44] \\
+\multicolumn{4}{l}{\textit{Bayreuth (end of test, capacity-matched; state: pulse resistances, DVA peak)}} \\
+different condition & 106 & -- & 16 [3, 33] \\
+replicates (reference) & 24 & -- & 4 [1, 20] \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\parbox{\linewidth}{\scriptsize Share of capacity- or SOH-matched pairs ($|\Delta q| \leq 0.25$ pp) whose measured states differ beyond the noise-aware tolerance, with 95 \% intervals (vertex bootstrap over cells; Wilson interval for the disjoint Bayreuth replicate pairs). Oxford: matched state pairs (cell pairs in parentheses; a cell pair contributes several matched check-ups) with every feature of L2-L4 measured in both states (complete case); a missing measurement is never counted as equivalence. L2: resistance increase and polarization resistance; L4: adds the mean C/2 voltage, the rate capability and the degradation modes. Stanford: the four rows use different sets of impedance features of the same 19 cells; more features give more opportunities to exceed a tolerance. Bayreuth: a pair is non-equivalent if its distance (pulse resistances and DVA peak) strictly exceeds the 95th percentile of the replicate pairs (an in-sample reference); capacity is used for matching only.}
+\end{table}

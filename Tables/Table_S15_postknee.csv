@@ -1,0 +1,8 @@
+Quantity,Value,Note
+"knee onset, G05-C05",251 EFC,knee point 664 EFC
+"knee onset, G05-C06",402 EFC,knee point 756 EFC
+"knee onset, G05-C16",363 EFC,knee point 572 EFC
+"knee onset, mean (SD)",339 (78) EFC,CV 0.23
+"ROM RMSE, pre-knee regime",0.9 pp (Δq),2.3 % (Δr); 24 check-ups
+"ROM RMSE, transition regime",6.3 pp (Δq),8.4 % (Δr); 27 check-ups
+"ROM RMSE, post-knee regime",44.3 pp (Δq),80.1 % (Δr); 38 check-ups

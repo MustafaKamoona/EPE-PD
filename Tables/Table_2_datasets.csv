@@ -1,0 +1,4 @@
+Dataset,Cells,Conditions,Observation,Use
+Oxford path-dependent degradation,"28 cells, 10 protocol groups","NCR18650BD (NCA/graphite), 24 °C; CC, CC-CV, float, storage, rest and continuous cycling",272-947 d test time; 415 valid check-ups,"state ambiguity; measured horizons (replicates, shifted origin, other period); model calibration"
+Bayreuth temperature and C-rate matrix,"48 cells, 24 conditions (2 per condition)","Varta CP1654 coin cells (NMC/graphite, 120 mAh); 0-55 °C, 0.5-1.5 C",70 aging cycles of 5 h; check-ups at 25 °C at start and end,replicate horizons; state ambiguity at the end of the test
+Stanford multi-SoC impedance aging,22 documented cells (19 with standard spectra),"5 calendar, 17 cycling conditions; 0, 25, 40 °C",90 d; capacity and EIS at 0-100 % SoC (25 °C),"state ambiguity at matched SOH (no replicated condition, no common future)"

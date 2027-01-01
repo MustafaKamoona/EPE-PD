@@ -1,0 +1,62 @@
+{
+  "title": "EPE-PD: Electrochemical Predictive Equivalence and Prognostic Divergence",
+  "description": "<p>A reproducible Python framework for electrochemical predictive equivalence, prognostic divergence, and uncertainty quantification in lithium-ion batteries.</p><p>EPE-PD defines when two cells remain equivalent for their future use and provides the following components:</p><ul><li>estimation of censored equivalence horizons with survival analysis;</li><li>comparison of electrochemical states at matched capacity;</li><li>simulation of counterfactual divergence with a reduced-order degradation model;</li><li>attribution of divergence to observable and latent state components;</li><li>quantification of measurement-dependent predictive ambiguity in a 200,000-member virtual population;</li><li>calibration of prediction bands on held-out cells;</li><li>a benchmark of divergence scores without information leakage.</li></ul><p>The release contains the following parts:</p><ul><li>the Python package;</li><li>the 27 analysis stages;</li><li>unit tests and independent verification scripts;</li><li>a figure-production notebook;</li><li>the figures and tables of the results.</li></ul><p>It is demonstrated on the public Oxford, Bayreuth, and Stanford battery aging datasets, which are not redistributed. The numerical results, model parameters, and processed data are archived in a separate Zenodo research data record.</p>",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "license": "mit",
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Kamoona, Mustafa A.",
+      "affiliation": "Universidad de Sevilla",
+      "orcid": "0000-0002-2873-6218"
+    }
+  ],
+  "keywords": [
+    "lithium-ion batteries",
+    "battery degradation",
+    "predictive equivalence",
+    "prognostic divergence",
+    "state of health",
+    "degradation modes",
+    "reduced-order model",
+    "survival analysis",
+    "uncertainty quantification",
+    "virtual population",
+    "Shapley attribution",
+    "reproducible research"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5287/bodleian:v0ervBv6p",
+      "relation": "references",
+      "scheme": "doi",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.5287/bodleian:2zvyknyRg",
+      "relation": "references",
+      "scheme": "doi",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.5287/bodleian:j1a2ed7ow",
+      "relation": "references",
+      "scheme": "doi",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.5281/zenodo.15755725",
+      "relation": "references",
+      "scheme": "doi",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.17605/OSF.IO/J2SN4",
+      "relation": "references",
+      "scheme": "doi",
+      "resource_type": "dataset"
+    }
+  ],
+  "notes": "This work was supported by the Ministerio de Ciencia e Innovación (MCIN), Agencia Estatal de Investigación (AEI), 10.13039/501100011033, through the European Regional Development Fund (ERDF), \"A way of making Europe,\" under Grant PID2021-124571OB-I00; by CDTI under Project Ad-Grhid MIG-20221009, 127835OB-I00; and by the European Commission through the projects COCOON (COoperative Cyber prOtectiON for modern power grids) under Grant 101120221 and SUNRISE under Grant 101079200."
+}

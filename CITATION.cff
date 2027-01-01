@@ -1,0 +1,103 @@
+cff-version: 1.2.0
+message: >-
+  If you use this software, please cite it as below. Please also cite the
+  original datasets listed under references.
+type: software
+title: "EPE-PD: Electrochemical Predictive Equivalence and Prognostic Divergence"
+abstract: >-
+  A reproducible Python framework for electrochemical predictive
+  equivalence, prognostic divergence, and uncertainty quantification in
+  lithium-ion batteries. EPE-PD defines when two cells remain equivalent
+  for their future use, estimates censored equivalence horizons, compares
+  electrochemical states at matched capacity, simulates counterfactual
+  divergence with a reduced-order degradation model, attributes divergence
+  to observable and latent state components, quantifies
+  measurement-dependent predictive ambiguity in a virtual population,
+  calibrates prediction bands on held-out cells, and benchmarks divergence
+  scores without information leakage. It is demonstrated on the public
+  Oxford, Bayreuth, and Stanford battery aging datasets.
+authors:
+  - family-names: Kamoona
+    given-names: Mustafa A.
+    affiliation: Universidad de Sevilla
+    orcid: "https://orcid.org/0000-0002-2873-6218"
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/MustafaKamoona/EPE-PD"
+url: "https://github.com/MustafaKamoona/EPE-PD"
+keywords:
+  - lithium-ion batteries
+  - battery degradation
+  - predictive equivalence
+  - prognostic divergence
+  - state of health
+  - degradation modes
+  - reduced-order model
+  - survival analysis
+  - uncertainty quantification
+  - virtual population
+  - Shapley attribution
+  - reproducible research
+references:
+  - type: data
+    title: Path Dependent Battery Degradation Dataset Part 1
+    authors:
+      - family-names: Raj
+        given-names: T.
+    publisher:
+      name: University of Oxford
+    year: 2020
+    doi: 10.5287/bodleian:v0ervBv6p
+    license: ODbL-1.0
+  - type: data
+    title: Path Dependent Battery Degradation Dataset Part 2
+    authors:
+      - family-names: Raj
+        given-names: T.
+    publisher:
+      name: University of Oxford
+    year: 2021
+    doi: 10.5287/bodleian:2zvyknyRg
+    license: ODbL-1.0
+  - type: data
+    title: Path Dependent Battery Degradation Dataset Part 3
+    authors:
+      - family-names: Raj
+        given-names: T.
+    publisher:
+      name: University of Oxford
+    year: 2021
+    doi: 10.5287/bodleian:j1a2ed7ow
+    license: ODbL-1.0
+  - type: data
+    title: Degradation path indicators for lithium-ion batteries
+    authors:
+      - family-names: Röder
+        given-names: Fridolin
+      - family-names: Plank
+        given-names: Christian
+      - family-names: Danzer
+        given-names: Michael A.
+      - family-names: Ramasubramanian
+        given-names: Srivatsan
+    publisher:
+      name: Zenodo
+    year: 2025
+    doi: 10.5281/zenodo.15755725
+    license: CC-BY-4.0
+  - type: data
+    title: >-
+      Calendar and cycle aging dataset for lithium-ion batteries with
+      multi-SOC electrochemical impedance spectroscopy measurements
+    authors:
+      - family-names: Chu
+        given-names: Colin
+      - family-names: Onori
+        given-names: Simona
+      - family-names: Khan
+        given-names: Muhammad Aadil
+    publisher:
+      name: OSF
+    year: 2025
+    doi: 10.17605/OSF.IO/J2SN4
+    license: CC-BY-4.0

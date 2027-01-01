@@ -1,0 +1,19 @@
+H (d),Source,Median,> 1,KS p total,KS p capacity,KS p resistance,KS p energy
+50,measured,0.35,0.14,-,-,-,-
+50,"noise only, independent",0.65,0.28,< 0.001,0.451,0.256,0.124
+50,"noise only, co-test correlated",0.30,0.04,0.799,0.037,0.518,0.004
+50,+ initial state,0.31,0.04,0.826,0.012,0.595,0.009
+50,+ cell heterogeneity,0.35,0.04,0.879,0.121,0.860,0.031
+50,"heterogeneity, no noise",0.10,0.00,< 0.001,< 0.001,< 0.001,< 0.001
+100,measured,0.51,0.23,-,-,-,-
+100,"noise only, independent",0.97,0.48,< 0.001,0.138,0.259,0.037
+100,"noise only, co-test correlated",0.45,0.08,0.322,0.008,0.499,0.040
+100,+ initial state,0.48,0.11,0.334,0.005,0.472,0.043
+100,+ cell heterogeneity,0.56,0.13,0.392,0.058,0.421,0.259
+100,"heterogeneity, no noise",0.20,0.00,< 0.001,< 0.001,0.005,< 0.001
+200,measured,0.80,0.36,-,-,-,-
+200,"noise only, independent",1.25,0.67,0.003,0.053,0.629,0.003
+200,"noise only, co-test correlated",0.58,0.14,0.071,0.015,0.261,0.031
+200,+ initial state,0.65,0.22,0.118,0.099,0.306,0.249
+200,+ cell heterogeneity,0.82,0.34,0.403,0.911,0.494,0.960
+200,"heterogeneity, no noise",0.38,0.09,< 0.001,0.028,0.051,< 0.001

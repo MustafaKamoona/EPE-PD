@@ -1,0 +1,51 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "epepd"
+version = "1.0.0"
+description = "A reproducible Python framework for electrochemical predictive equivalence, prognostic divergence, and uncertainty quantification in lithium-ion batteries."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Mustafa A. Kamoona" }]
+requires-python = ">=3.10"
+keywords = [
+    "lithium-ion battery", "battery degradation", "state of health", "predictive equivalence",
+    "prognostic divergence", "uncertainty quantification", "survival analysis", "reduced-order model",
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Operating System :: OS Independent",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering",
+]
+# Minimum versions; the exact versions used for the reported results are pinned in requirements.txt.
+dependencies = [
+    "numpy>=2.2",
+    "scipy>=1.15",
+    "pandas>=2.3",
+    "matplotlib>=3.10",
+    "pyarrow>=19",
+    "h5py>=3.13",
+    "openpyxl>=3.1",
+    "scikit-learn>=1.6",
+    "statsmodels>=0.14",
+    "SALib>=1.5",
+    "mat-io>=0.4.2",
+    "joblib>=1.4",
+    "tqdm>=4.67",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8.3"]
+notebook = ["nbformat>=5.10", "nbclient>=0.10", "nbconvert>=7.16", "ipykernel>=6.29"]
+
+[tool.setuptools.packages.find]
+where = ["Code"]
+include = ["epepd*"]
+
+[tool.pytest.ini_options]
+testpaths = ["Tests"]

@@ -1,0 +1,11 @@
+Design,Cell pairs (origin pairs),S(100 d),S(200 d),RMST_200 (d),Absolute: violated at origin,Absolute: S(200 d),Absolute: RMST_200 (d)
+-- Measured (common future protocol; ε = 1),,,,,,,
+Oxford: replicates,25 (25),"0.68 [0.32, 1.00]",0.56,"148 [100, 191]",0.04,0.52,"150 [95, 191]"
+"Oxford: same protocol, shifted origin",26 (119),"0.65 [0.34, 0.92]",0.52,"137 [79, 181]",0.43,0.41,"91 [33, 150]"
+"Oxford: same duty, other period",31 (109),"0.41 [0.10, 0.70]",0.20,"100 [56, 147]",0.79,0.00,"10 [1, 20]"
+Bayreuth: replicates (S at 70 aging cycles),24 (24),"0.75 [0.53, 0.88]",-,-,-,-,-
+"-- Model counterfactual (SOH-matched origins, worst-case common future)",,,,,,,
+same protocol,24 (114),1.00,"1.00 [1.00, 1.00]",-,0.41,"0.56 [0.24, 0.83]",-
+"same duty, other period",33 (124),1.00,"0.99 [0.95, 1.00]",-,0.79,"0.16 [0.02, 0.38]",-
+different protocol,269 (739),0.98,"0.92 [0.80, 1.00]",-,0.89,"0.09 [0.04, 0.16]",-
+all matched pairs,326 (977),0.99,"0.93 [0.83, 1.00]",-,0.84,"0.13 [0.08, 0.21]",-

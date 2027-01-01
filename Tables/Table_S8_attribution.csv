@@ -1,0 +1,25 @@
+Model; pairs,Cell pairs (origin pairs),"Median D_inc,max",Latent share,"Latent share, worst future",|Interaction| / divergence,Passivation only,Kinetic state without ℓ
+-- selected (SEI with renewal),,,,,,,
+same protocol,24 (114),0.05,"23 [6, 43]",24 %,0.32,0.06,0.36
+"same duty, other period",33 (124),0.12,"14 [5, 32]",14 %,0.25,0.21,0.17
+different protocol,269 (739),0.45,"61 [52, 69]",56 %,0.41,0.82,0.12
+"different protocol, with a G6 cell",27 (171),0.81,"78 [74, 81]",73 %,0.03,0.77,0.12
+"different protocol, without G6",242 (568),0.40,"57 [50, 65]",52 %,0.50,0.84,0.12
+-- SEI without renewal,,,,,,,
+same protocol,24 (114),0.06,"37 [16, 54]",37 %,0.37,-,-
+"same duty, other period",33 (124),0.19,"28 [16, 43]",26 %,0.39,-,-
+different protocol,269 (739),0.55,"72 [64, 78]",74 %,0.34,-,-
+"different protocol, with a G6 cell",27 (171),0.82,"82 [78, 86]",83 %,0.06,-,-
+"different protocol, without G6",242 (568),0.48,"70 [62, 76]",72 %,0.39,-,-
+-- exposure resistance law,,,,,,,
+same protocol,24 (114),0.04,"4 [2, 9]",4 %,0.12,-,-
+"same duty, other period",33 (124),0.11,"9 [2, 24]",8 %,0.19,-,-
+different protocol,269 (739),0.36,"48 [34, 60]",46 %,0.51,-,-
+"different protocol, with a G6 cell",27 (171),0.68,"75 [71, 78]",69 %,0.05,-,-
+"different protocol, without G6",242 (568),0.28,"41 [32, 51]",41 %,0.62,-,-
+"-- selected model, origin-pair weighting (sensitivity)",,,,,,,
+same protocol,24 (114),0.05,"18 [7, 38]",18 %,0.27,,
+"same duty, other period",33 (124),0.12,"10 [6, 23]",10 %,0.22,,
+different protocol,269 (739),0.45,"63 [49, 74]",58 %,0.29,,
+"different protocol, with a G6 cell",27 (171),0.81,"80 [76, 85]",76 %,0.03,,
+"different protocol, without G6",242 (568),0.40,"53 [47, 60]",48 %,0.44,,

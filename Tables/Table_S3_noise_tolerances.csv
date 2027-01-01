@@ -1,0 +1,22 @@
+Feature,Level,Noise SD (%),Nominal (%),Tolerance (%)
+"-- Oxford (relative values; tolerance = max(nominal, 3√2 SD))",,,,
+C/2 capacity q,L1,0.17,-,matching
+resistance increase ΔR_50/R_ref,L2,0.82,5.0,5.00
+polarization resistance R_p/R_ref,L2,1.08,5.0,5.00
+mean C/2 voltage v,L3,0.04,0.5,0.50
+rate capability k_24=Q_C/2/Q_C/24,L3,0.27,0.5,1.15
+cyclable lithium n_Li,L4,0.50,1.0,2.11
+PE capacity C_p,L4,0.45,1.0,1.92
+NE capacity C_n,L4,1.39,1.0,5.91
+"-- Stanford (relative to the cell's day-0 value; tolerance = max(nominal, 3√2 SD))",,,,
+SOH (1C capacity),L1,0.43,-,matching
+"ohmic resistance R_0, 0 % SoC",EIS,1.72,5,7.31
+"ohmic resistance R_0, 25 % SoC",EIS,1.61,5,6.83
+"ohmic resistance R_0, 50 % SoC",EIS,2.14,5,9.08
+"ohmic resistance R_0, 75 % SoC",EIS,1.40,5,5.94
+"ohmic resistance R_0, 100 % SoC",EIS,1.78,5,7.53
+"polarization R_p, 0 % SoC",EIS,7.23,10,30.69
+"polarization R_p, 25 % SoC",EIS,8.94,10,37.93
+"polarization R_p, 50 % SoC",EIS,6.90,10,29.29
+"polarization R_p, 75 % SoC",EIS,8.15,10,34.60
+"polarization R_p, 100 % SoC",EIS,5.23,10,22.21

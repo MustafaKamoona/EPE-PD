@@ -1,0 +1,575 @@
+{
+ "description": "Raw datasets used in this study. The files are not part of the repository; download them from the identifiers below into the folders listed and verify them with the checksums.",
+ "manifest_date": "2026-12-06",
+ "datasets": {
+  "Oxford_Path-Dependent_Degradation_Dataset": {
+   "title": "Path Dependent Battery Degradation Dataset, Parts 1-3",
+   "provider": "Battery Intelligence Lab, University of Oxford (Oxford Research Archive, ORA)",
+   "authors": "T. Raj, D. A. Howey (dataset read-me files)",
+   "identifiers": {
+    "Part 1 (folder root: Group_1-4.zip, EIS.zip, Half_Cell.zip, guides)": "https://doi.org/10.5287/bodleian:v0ervBv6p",
+    "Part 2 (folder Part_2)": "https://doi.org/10.5287/bodleian:2zvyknyRg",
+    "Part 3 (folder Part_3)": "https://doi.org/10.5287/bodleian:j1a2ed7ow"
+   },
+   "rights": "Open Data Commons Open Database License (ODbL) v1.0, as stated in the Oxford Research Archive records; copyright (c) 2020 (Part 1) and 2021 (Parts 2-3), The Chancellor, Masters and Scholars of the University of Oxford and the dataset researchers (see Readme.txt of each part). Not redistributed in this repository.",
+   "related_publication": "T. Raj, A. A. Wang, C. W. Monroe, D. A. Howey, Batteries & Supercaps 3 (2020) 1377-1385, https://doi.org/10.1002/batt.202000160",
+   "cells": "Panasonic NCR18650BD (NCA/graphite, 3 Ah), 10 groups, 24 degC",
+   "folder": "All_Data/Oxford_Path-Dependent_Degradation_Dataset",
+   "n_files": 27,
+   "total_bytes": 8950681432
+  },
+  "Bayreuth_2025_Dataset": {
+   "title": "Degradation path indicators for lithium-ion batteries (dataset)",
+   "provider": "University of Bayreuth (Zenodo)",
+   "authors": "F. R\u00f6der, C. Plank, M. A. Danzer, S. Ramasubramanian (Zenodo record creators)",
+   "identifiers": {
+    "record": "https://doi.org/10.5281/zenodo.15755725"
+   },
+   "rights": "Creative Commons Attribution 4.0 International (CC BY 4.0), as stated in the Zenodo record",
+   "related_publication": "S. Ramasubramanian, C. Plank, M. A. Danzer, F. R\u00f6der, J. Energy Storage 140 (2025) 119113, https://doi.org/10.1016/j.est.2025.119113",
+   "cells": "48 cells, 24 conditions (0-55 degC, 0.5-1.5C), two cells per condition",
+   "folder": "All_Data/Bayreuth_2025_Dataset",
+   "n_files": 59,
+   "total_bytes": 918341772
+  },
+  "Stanford_2026_Dataset": {
+   "title": "Calendar and cycle aging dataset for lithium-ion batteries with multi-SOC electrochemical impedance spectroscopy measurements",
+   "provider": "Stanford University (Open Science Framework, project j2sn4)",
+   "authors": "C. Chu, S. Onori, M. A. Khan (DataCite record creators)",
+   "identifiers": {
+    "record": "https://doi.org/10.17605/OSF.IO/J2SN4",
+    "project": "https://osf.io/j2sn4/"
+   },
+   "rights": "Creative Commons Attribution 4.0 International (CC BY 4.0), as stated in the DataCite/OSF record",
+   "related_publication": "M. A. Khan, C. Chu, S. Onori, Data in Brief 64 (2026) 112282, https://doi.org/10.1016/j.dib.2025.112282",
+   "cells": "22 documented prismatic NMC/graphite cells (5 Ah); 5 calendar and 17 cycling conditions (condition table of the data article; S2 and S18 excluded by the authors), 90 days",
+   "folder": "All_Data/Stanford_2026_Dataset",
+   "n_files": 1,
+   "total_bytes": 59802126
+  }
+ },
+ "files": [
+  {
+   "dataset": "Bayreuth_2025_Dataset",
+   "path": "Bayreuth_2025_Dataset/data_processing_capacity.py",
+   "size_bytes": 2706,
+   "sha256": "4b112f56fd03d62a40af880412b46261cf5a2a13a1b48f68d8c8aea32b60d02e"
+  },
+  {
+   "dataset": "Bayreuth_2025_Dataset",
+   "path": "Bayreuth_2025_Dataset/data_processing_OCV_fits.py",
+   "size_bytes": 8001,
+   "sha256": "a53f513ec205cf7910a50e8e54d0b74640c7ab0f1f908194a0db3178e853c7d9"
+  },
+  {
+   "dataset": "Bayreuth_2025_Dataset",
+   "path": "Bayreuth_2025_Dataset/data_processing_resistance_charge.py",
+   "size_bytes": 3375,
+   "sha256": "2d81c950016e7eb46ed27d2553f8ed069832b1a595c0e424f7c0d1c2679d05c6"
+  },
+  {
+   "dataset": "Bayreuth_2025_Dataset",
+   "path": "Bayreuth_2025_Dataset/data_processing_resistance_discharge.py",
+   "size_bytes": 3432,
+   "sha256": "eda23d5416f6929af3734c86e887566353264dce1b2c75c327d18050851e2e16"
+  },
+  {
+   "dataset": "Bayreuth_2025_Dataset",
+   "path": "Bayreuth_2025_Dataset/extracted_degradation_metrics.xlsx",
+   "size_bytes": 16984,
+   "sha256": "ab8845b3d7e6a9aae6bfe5f73fd6173631d1ef75bfb59a4164af7302fbfdbeff"
+  },
+  {
+   "dataset": "Bayreuth_2025_Dataset",
+   "path": "Bayreuth_2025_Dataset/F0001.zip",
+   "size_bytes": 16057058,
+   "sha256": "ad9527ab6f56c18e6e802d2820b5f53679ea6405844031e304a6cd7725a7f066"
+  },
+  {
+   "dataset": "Bayreuth_2025_Dataset",
+   "path": "Bayreuth_2025_Dataset/F0002.zip",
+   "size_bytes": 21349140,
+   "sha256": "6fbfa6575afe0f7caa4ddfe81e76a8891b19e65502c3c0362bce503f4a702007"
+  },
+  {
+   "dataset": "Bayreuth_2025_Dataset",
+   "path": "Bayreuth_2025_Dataset/F0003.zip",
+   "size_bytes": 18026931,
+   "sha256": "e97f980f5e154f6da67f609308601d32574ce2b1beebf657897916676f47fef2"
+  },
+  {
+   "dataset": "Bayreuth_2025_Dataset",
+   "path": "Bayreuth_2025_Dataset/F0004.zip",
+   "size_bytes": 17415630,
+   "sha256": "071c93af8f9d5d47d62db5205f5c43e4cfe9200921538876f1e3f1e79598b5d6"
+  },
+  {
+   "dataset": "Bayreuth_2025_Dataset",
+   "path": "Bayreuth_2025_Dataset/F0006.zip",
+   "size_bytes": 16544248,
+   "sha256": "6c8a1c40ec9e78c2d1563fe21972967fef70ac1b230c811ba35678b415335b4f"
+  },
+  {
+   "dataset": "Bayreuth_2025_Dataset",
+   "path": "Bayreuth_2025_Dataset/F0007.zip",
+   "size_bytes": 18993991,
+   "sha256": "fa55599290a9c44c8d1af530b8499c2e3fbad43c6470a14b957fc83c0905bfe9"
+  },
+  {
+   "dataset": "Bayreuth_2025_Dataset",
+   "path": "Bayreuth_2025_Dataset/F0008.zip",
+   "size_bytes": 17502175,
+   "sha256": "68c8adab53e6945afd3c44ed988d3431d881c2673ad8708830bf019ae2335e77"
+  },
+  {
+   "dataset": "Bayreuth_2025_Dataset",
+   "path": "Bayreuth_2025_Dataset/F0009.zip",
+   "size_bytes": 17395999,
+   "sha256": "e0703acb4701742069c9e62319a9a3182d2dd50be1ceb72839fd81cece48a0e9"
+  },
+  {
+   "dataset": "Bayreuth_2025_Dataset",
+   "path": "Bayreuth_2025_Dataset/F0010.zip",
+   "size_bytes": 21778184,
+   "sha256": "eedb4b9e67a1cdcbc7f98736d745187b1e5e33b5f62422ffb44613eba7d8a453"
+  },
+  {
+   "dataset": "Bayreuth_2025_Dataset",
+   "path": "Bayreuth_2025_Dataset/F0011.zip",
+   "size_bytes": 19603671,
+   "sha256": "8bed0e83c3bc0fe96d24247300062347b25d15461d137feb045d3b12b877dc08"
+  },
+  {
+   "dataset": "Bayreuth_2025_Dataset",
+   "path": "Bayreuth_2025_Dataset/F0012.zip",
+   "size_bytes": 22465474,
+   "sha256": "eaca78e704e65056977b727a1d6fcb9cb60fcc6dc6254535b9cc1f6e7b63faf5"
+  },
+  {
+   "dataset": "Bayreuth_2025_Dataset",
+   "path": "Bayreuth_2025_Dataset/F0013.zip",
+   "size_bytes": 18929131,
+   "sha256": "a8cdd28f41e144e07f4a2e9780b0b369df38474c3755ccd9580984284b739c42"
+  },
+  {
+   "dataset": "Bayreuth_2025_Dataset",
+   "path": "Bayreuth_2025_Dataset/F0014.zip",
+   "size_bytes": 16139416,
+   "sha256": "955611a9a5ec3efc437afeea49a9657fce271919298799d2dadde43add085361"
+  },
+  {
+   "dataset": "Bayreuth_2025_Dataset",
+   "path": "Bayreuth_2025_Dataset/F0016.zip",
+   "size_bytes": 18872153,
+   "sha256": "51ebc9f79cdfb849afe3f968420b31e5cd6b7e8608372e521753b88ffd3ab4c3"
+  },
+  {
+   "dataset": "Bayreuth_2025_Dataset",
+   "path": "Bayreuth_2025_Dataset/F0017.zip",
+   "size_bytes": 22379415,
+   "sha256": "a8e9c62cd044a1a197cbc40e8d01c288621509a5bcb2826cbedb94eca64013bb"
+  },
+  {
+   "dataset": "Bayreuth_2025_Dataset",
+   "path": "Bayreuth_2025_Dataset/F0022.zip",
+   "size_bytes": 18603441,
+   "sha256": "b45e5246af18fb06a0732f60df9fb34908f3f1331d58b42782296948aef666ad"
+  },
+  {
+   "dataset": "Bayreuth_2025_Dataset",
+   "path": "Bayreuth_2025_Dataset/F0026.zip",
+   "size_bytes": 18872466,
+   "sha256": "7f3d0d1aedd5fe424fa775bbcaf03f6ddc24470c966e976598acf74301526333"
+  },
+  {
+   "dataset": "Bayreuth_2025_Dataset",
+   "path": "Bayreuth_2025_Dataset/F0031.zip",
+   "size_bytes": 24280725,
+   "sha256": "40602bd3e9a0b706b2e3996b5353d2d79ef418cdc83a0f0078121e26851dadef"
+  },
+  {
+   "dataset": "Bayreuth_2025_Dataset",
+   "path": "Bayreuth_2025_Dataset/F0036.zip",
+   "size_bytes": 19199268,
+   "sha256": "7f1b5d03ab3401e7b573fbd7b638f4681f79a7d056f6a10d49ddc8e5029c884e"
+  },
+  {
+   "dataset": "Bayreuth_2025_Dataset",
+   "path": "Bayreuth_2025_Dataset/F0048.zip",
+   "size_bytes": 16718780,
+   "sha256": "b71ebb36f566f3beaa5eb334a132fcbf3eb6a2dd93a321457a11d0f5f4000c7e"
+  },
+  {
+   "dataset": "Bayreuth_2025_Dataset",
+   "path": "Bayreuth_2025_Dataset/F0052.zip",
+   "size_bytes": 20961230,
+   "sha256": "da4a7b04e651a10ea8873fec6bf8c86197fe09febbad358f5aaf0a0bf6fb684c"
+  },
+  {
+   "dataset": "Bayreuth_2025_Dataset",
+   "path": "Bayreuth_2025_Dataset/F0054.zip",
+   "size_bytes": 19878540,
+   "sha256": "16a49d9c5bff74490dd671e303725161564463e0b84cedcb0c19dc4f7c9affc6"
+  },
+  {
+   "dataset": "Bayreuth_2025_Dataset",
+   "path": "Bayreuth_2025_Dataset/F0056.zip",
+   "size_bytes": 18706834,
+   "sha256": "5c29f2440555fe2f2d8c8236abfc4d6e5d1493a65b29dd1b2a66bd8c1c910b51"
+  },
+  {
+   "dataset": "Bayreuth_2025_Dataset",
+   "path": "Bayreuth_2025_Dataset/F0063.zip",
+   "size_bytes": 22358104,
+   "sha256": "2c0abdd8c3bd84868ab8f8a5977cfea152118cecec61de953d387adf02b502d8"
+  },
+  {
+   "dataset": "Bayreuth_2025_Dataset",
+   "path": "Bayreuth_2025_Dataset/F0064.zip",
+   "size_bytes": 22791615,
+   "sha256": "77811ba2a5e07043aee7bf3921308a8ae5e2be26f350892d6d40a2fdd663f6b1"
+  },
+  {
+   "dataset": "Bayreuth_2025_Dataset",
+   "path": "Bayreuth_2025_Dataset/F0065.zip",
+   "size_bytes": 15945271,
+   "sha256": "00cbe5aab8dd3a6516f3a433991ea2fcb4ed6c2bdd46ef0bce3005d837eeb993"
+  },
+  {
+   "dataset": "Bayreuth_2025_Dataset",
+   "path": "Bayreuth_2025_Dataset/F0067.zip",
+   "size_bytes": 17492508,
+   "sha256": "fa56de5e4611b0f4a4d2c6b6ec379995691dfe4a519308635f5838930d10edc6"
+  },
+  {
+   "dataset": "Bayreuth_2025_Dataset",
+   "path": "Bayreuth_2025_Dataset/F0068.zip",
+   "size_bytes": 15958404,
+   "sha256": "c35f4d9c9eddb04cddcf4515edee3379b494752b1a0259abeee03580d28d044d"
+  },
+  {
+   "dataset": "Bayreuth_2025_Dataset",
+   "path": "Bayreuth_2025_Dataset/F0069.zip",
+   "size_bytes": 22890494,
+   "sha256": "1356a181234909d3500f73c92d860611395f4f1d00cbe8675587bd6f483c4b11"
+  },
+  {
+   "dataset": "Bayreuth_2025_Dataset",
+   "path": "Bayreuth_2025_Dataset/F0108.zip",
+   "size_bytes": 22462953,
+   "sha256": "72afa3dab8d7d1e72549761ed4728ae1fdd0226a53aed9a8ce981b5069bf45ba"
+  },
+  {
+   "dataset": "Bayreuth_2025_Dataset",
+   "path": "Bayreuth_2025_Dataset/F0126.zip",
+   "size_bytes": 16423595,
+   "sha256": "bc13b77d735042e648295b117c6341639fa80e202d0b44573df788b091a9a9bb"
+  },
+  {
+   "dataset": "Bayreuth_2025_Dataset",
+   "path": "Bayreuth_2025_Dataset/F0127.zip",
+   "size_bytes": 16373600,
+   "sha256": "7487e46816432a49e39b294918b86149fdbb730277a767df00267573582b1b9f"
+  },
+  {
+   "dataset": "Bayreuth_2025_Dataset",
+   "path": "Bayreuth_2025_Dataset/F0129.zip",
+   "size_bytes": 17478359,
+   "sha256": "27bef59af0ba4b29aaecdf79384c6fb95c4ce5bf5ac402a4e444f9d90d6c1c44"
+  },
+  {
+   "dataset": "Bayreuth_2025_Dataset",
+   "path": "Bayreuth_2025_Dataset/F0132.zip",
+   "size_bytes": 19167301,
+   "sha256": "7f97dd04962fd1a69ab78ed0e4cc321224b7857749dd86fdce5d96b4923cb49f"
+  },
+  {
+   "dataset": "Bayreuth_2025_Dataset",
+   "path": "Bayreuth_2025_Dataset/F0133.zip",
+   "size_bytes": 21514129,
+   "sha256": "081c50520fdcce1d054b9503aba3e4aa6a346be874eab0a8bc1603233aec7270"
+  },
+  {
+   "dataset": "Bayreuth_2025_Dataset",
+   "path": "Bayreuth_2025_Dataset/F0136.zip",
+   "size_bytes": 21270168,
+   "sha256": "7498f4a8eb478e0a10e9c0be85c69801748115cf1088e3bbfbf1b116fab361a2"
+  },
+  {
+   "dataset": "Bayreuth_2025_Dataset",
+   "path": "Bayreuth_2025_Dataset/F0138.zip",
+   "size_bytes": 17152373,
+   "sha256": "416d3a4bf999e4637dc2c0796cf517c31d2ee7578254320cc19b576051a40ade"
+  },
+  {
+   "dataset": "Bayreuth_2025_Dataset",
+   "path": "Bayreuth_2025_Dataset/F0139.zip",
+   "size_bytes": 16900607,
+   "sha256": "c54bb6a548659072f9b7d35ccb8206674edfc271f5f3ac23419fddf50da7f0e5"
+  },
+  {
+   "dataset": "Bayreuth_2025_Dataset",
+   "path": "Bayreuth_2025_Dataset/F0141.zip",
+   "size_bytes": 20550888,
+   "sha256": "6d76fb1b2d1ec91d644c92ee35e91d3b960455792fa30206a060c409a0b5e9b6"
+  },
+  {
+   "dataset": "Bayreuth_2025_Dataset",
+   "path": "Bayreuth_2025_Dataset/F0142.zip",
+   "size_bytes": 19094795,
+   "sha256": "2df5efa5f38573497ebd3cdd3f7394a850bfe82f595ccd20efd76160809906fd"
+  },
+  {
+   "dataset": "Bayreuth_2025_Dataset",
+   "path": "Bayreuth_2025_Dataset/F0143.zip",
+   "size_bytes": 17424366,
+   "sha256": "012995d0d0093f65ef53c8db06ee978e6479071aa4c2d678b18f3139d520f6bf"
+  },
+  {
+   "dataset": "Bayreuth_2025_Dataset",
+   "path": "Bayreuth_2025_Dataset/F0144.zip",
+   "size_bytes": 18451077,
+   "sha256": "b683b5ab6811065978b820bba7791305a86c6b4ff4e2f8288985f709c4167c84"
+  },
+  {
+   "dataset": "Bayreuth_2025_Dataset",
+   "path": "Bayreuth_2025_Dataset/F0145.zip",
+   "size_bytes": 18688024,
+   "sha256": "5cdf2fcc80788ab7a5b985b06a16a4dc275f8e1fc39ec0591c3e517def4cacbf"
+  },
+  {
+   "dataset": "Bayreuth_2025_Dataset",
+   "path": "Bayreuth_2025_Dataset/F0148.zip",
+   "size_bytes": 20164545,
+   "sha256": "aa5baef68d5dd9a458b54ccd56e45b56f73ec12c8ea9912f2ec67b2edf2a17f4"
+  },
+  {
+   "dataset": "Bayreuth_2025_Dataset",
+   "path": "Bayreuth_2025_Dataset/F0150.zip",
+   "size_bytes": 16568166,
+   "sha256": "cbccfbb4ff33dc1fe8b9ab409846c64d963769583d14a9de7b552a9aa43fffe1"
+  },
+  {
+   "dataset": "Bayreuth_2025_Dataset",
+   "path": "Bayreuth_2025_Dataset/F0152.zip",
+   "size_bytes": 19575507,
+   "sha256": "4c9d2208d1439f498fb3d02dbab6929e7932260ea6125ebbeea9d8ce4b9d78d3"
+  },
+  {
+   "dataset": "Bayreuth_2025_Dataset",
+   "path": "Bayreuth_2025_Dataset/F0155.zip",
+   "size_bytes": 22555253,
+   "sha256": "c3be889e391e57257c647d19910bcbac7de64d5f9e243d7620b0001f89ef6a18"
+  },
+  {
+   "dataset": "Bayreuth_2025_Dataset",
+   "path": "Bayreuth_2025_Dataset/F0156.zip",
+   "size_bytes": 18335046,
+   "sha256": "2628fdc17e4afaaaa87bd004e392be9f4492ff01eb523cd23aa228019f4da89c"
+  },
+  {
+   "dataset": "Bayreuth_2025_Dataset",
+   "path": "Bayreuth_2025_Dataset/plot_figure_2.py",
+   "size_bytes": 4953,
+   "sha256": "9a6fcb398510c60c2912a4d3df62ea0e2e8b043ce612ef08c20dff00b3747856"
+  },
+  {
+   "dataset": "Bayreuth_2025_Dataset",
+   "path": "Bayreuth_2025_Dataset/plot_figure_3.py",
+   "size_bytes": 5004,
+   "sha256": "c84a942c71440510032643717a83d3cd93cd6192647ea0d35e62f735ccdad2c3"
+  },
+  {
+   "dataset": "Bayreuth_2025_Dataset",
+   "path": "Bayreuth_2025_Dataset/plot_figure_4.py",
+   "size_bytes": 8481,
+   "sha256": "8d379552a04acaf13191de181fc8c56595d977b63f34c75d3744c726f59ebda8"
+  },
+  {
+   "dataset": "Bayreuth_2025_Dataset",
+   "path": "Bayreuth_2025_Dataset/plot_figure_5.py",
+   "size_bytes": 8029,
+   "sha256": "527a686b27ccceecd75abb134f2bc0147bbacd26368df34d40027b0a39e172d3"
+  },
+  {
+   "dataset": "Bayreuth_2025_Dataset",
+   "path": "Bayreuth_2025_Dataset/plot_figure_6.py",
+   "size_bytes": 8918,
+   "sha256": "d7a6b5c86aef394b7797af9869cd8831bd78e83868ac1fdf85034398bba50e9a"
+  },
+  {
+   "dataset": "Bayreuth_2025_Dataset",
+   "path": "Bayreuth_2025_Dataset/plot_figure_8.py",
+   "size_bytes": 10841,
+   "sha256": "36b7d57753773337114cf7ebaaaf09e3b9c6200a3561dcf5bb46954b4f9a4da7"
+  },
+  {
+   "dataset": "Oxford_Path-Dependent_Degradation_Dataset",
+   "path": "Oxford_Path-Dependent_Degradation_Dataset/EIS.zip",
+   "size_bytes": 190279,
+   "sha256": "64d1fc94dcd3b2403d3f84b88666781a4f6153068e2ef4311d7cde97106a6d27"
+  },
+  {
+   "dataset": "Oxford_Path-Dependent_Degradation_Dataset",
+   "path": "Oxford_Path-Dependent_Degradation_Dataset/Group_1.zip",
+   "size_bytes": 862297104,
+   "sha256": "72425bb5bb4c205161bd6d688219cdb8db54bc069249aedee1bd06ae4d771c1d"
+  },
+  {
+   "dataset": "Oxford_Path-Dependent_Degradation_Dataset",
+   "path": "Oxford_Path-Dependent_Degradation_Dataset/Group_2.zip",
+   "size_bytes": 759769860,
+   "sha256": "4641d6cfc8bc9535c8ec8fe69ed45d02447b2e3420816c0b66785f56687a61a6"
+  },
+  {
+   "dataset": "Oxford_Path-Dependent_Degradation_Dataset",
+   "path": "Oxford_Path-Dependent_Degradation_Dataset/Group_3.zip",
+   "size_bytes": 811325267,
+   "sha256": "f4ee448f0e35ee41ee249382fb3cd6f7c0a2abb1b5774a32146a7c5f5d7e0159"
+  },
+  {
+   "dataset": "Oxford_Path-Dependent_Degradation_Dataset",
+   "path": "Oxford_Path-Dependent_Degradation_Dataset/Group_4.zip",
+   "size_bytes": 829038308,
+   "sha256": "57b2ebeb6775525aa2275905c8e1406c2be8c63f49ba0c5ef28019f18e8cf736"
+  },
+  {
+   "dataset": "Oxford_Path-Dependent_Degradation_Dataset",
+   "path": "Oxford_Path-Dependent_Degradation_Dataset/Guide_to_Datafiles.pdf",
+   "size_bytes": 125508,
+   "sha256": "7431d5a7f94881e19d209452ab44820f9a0ddec0424ae930cbc2f474dead493c"
+  },
+  {
+   "dataset": "Oxford_Path-Dependent_Degradation_Dataset",
+   "path": "Oxford_Path-Dependent_Degradation_Dataset/Guide_to_Datafiles.xlsx",
+   "size_bytes": 21906,
+   "sha256": "54f8fddb5d71e9c7179ac25d45b751b12f2b413573a7f190a8ffef95135a6aa7"
+  },
+  {
+   "dataset": "Oxford_Path-Dependent_Degradation_Dataset",
+   "path": "Oxford_Path-Dependent_Degradation_Dataset/Half_Cell.zip",
+   "size_bytes": 8926444,
+   "sha256": "43682be83c416f12e046ba97ee7d45b3b311615e0ef4b93c243e3f3462ec4dcd"
+  },
+  {
+   "dataset": "Oxford_Path-Dependent_Degradation_Dataset",
+   "path": "Oxford_Path-Dependent_Degradation_Dataset/Part_2/EIS.zip",
+   "size_bytes": 209706,
+   "sha256": "ea2400a9b48ff7ae91d5fda48945929b679ff0da1cf533b7b289b44abfd4f91a"
+  },
+  {
+   "dataset": "Oxford_Path-Dependent_Degradation_Dataset",
+   "path": "Oxford_Path-Dependent_Degradation_Dataset/Part_2/Group_1.zip",
+   "size_bytes": 397620136,
+   "sha256": "dade6dcd0732e5f97df5f20023139231282340f365f93037d3eedd0db59e9f7c"
+  },
+  {
+   "dataset": "Oxford_Path-Dependent_Degradation_Dataset",
+   "path": "Oxford_Path-Dependent_Degradation_Dataset/Part_2/Group_2.zip",
+   "size_bytes": 394231668,
+   "sha256": "72766655060e5f386324422a2852657edb7da4ecd651f7fbf291f915042f192c"
+  },
+  {
+   "dataset": "Oxford_Path-Dependent_Degradation_Dataset",
+   "path": "Oxford_Path-Dependent_Degradation_Dataset/Part_2/Group_3.zip",
+   "size_bytes": 384244105,
+   "sha256": "e9b9d8dabbea552be628c212281ab71fc4f1f508a4c84e033bb08a07505f9059"
+  },
+  {
+   "dataset": "Oxford_Path-Dependent_Degradation_Dataset",
+   "path": "Oxford_Path-Dependent_Degradation_Dataset/Part_2/Group_4.zip",
+   "size_bytes": 369915680,
+   "sha256": "b61c8bbf4dffcbb858530d56627b08475a092a20f46557fff15c62f1226cb6ef"
+  },
+  {
+   "dataset": "Oxford_Path-Dependent_Degradation_Dataset",
+   "path": "Oxford_Path-Dependent_Degradation_Dataset/Part_2/Group_5.zip",
+   "size_bytes": 1338284026,
+   "sha256": "9fcd4ce50d40efb35231349c559515f12cbcf4a4351a40b8ba5e074ca9f87127"
+  },
+  {
+   "dataset": "Oxford_Path-Dependent_Degradation_Dataset",
+   "path": "Oxford_Path-Dependent_Degradation_Dataset/Part_2/Group_6.zip",
+   "size_bytes": 211842454,
+   "sha256": "9c00cb4fcb34b151dd84bc58045af94c255728b21fbff85909d1ed9c611c79ee"
+  },
+  {
+   "dataset": "Oxford_Path-Dependent_Degradation_Dataset",
+   "path": "Oxford_Path-Dependent_Degradation_Dataset/Part_2/Guide_to_Datafiles_2.pdf",
+   "size_bytes": 113443,
+   "sha256": "8d0089c52d7bd0604d1703c5cf56ca59a7210710d7aefda838eba5c5e883cbcf"
+  },
+  {
+   "dataset": "Oxford_Path-Dependent_Degradation_Dataset",
+   "path": "Oxford_Path-Dependent_Degradation_Dataset/Part_2/Guide_to_Datafiles_2.xlsx",
+   "size_bytes": 15335,
+   "sha256": "8031e1ddc78ff13935542882eccbc11a3708bda01cf76cda3987ada2971d04e7"
+  },
+  {
+   "dataset": "Oxford_Path-Dependent_Degradation_Dataset",
+   "path": "Oxford_Path-Dependent_Degradation_Dataset/Part_2/Readme.txt",
+   "size_bytes": 5177,
+   "sha256": "2d834e1afb16bfcc75dddae4910b3c8a8b250324e58511ac8eb641adb5411d4c"
+  },
+  {
+   "dataset": "Oxford_Path-Dependent_Degradation_Dataset",
+   "path": "Oxford_Path-Dependent_Degradation_Dataset/Part_3/EIS.zip",
+   "size_bytes": 113901,
+   "sha256": "7e1bdd1d92bc97fe0c670637649a997ac5cd221caa06a1db0d79dfd9ab89962d"
+  },
+  {
+   "dataset": "Oxford_Path-Dependent_Degradation_Dataset",
+   "path": "Oxford_Path-Dependent_Degradation_Dataset/Part_3/Group_10.zip",
+   "size_bytes": 900287513,
+   "sha256": "5a21fc23e6470693f01b8d6ea05c02b4595f721efe2b19ddca7912dd0f691c54"
+  },
+  {
+   "dataset": "Oxford_Path-Dependent_Degradation_Dataset",
+   "path": "Oxford_Path-Dependent_Degradation_Dataset/Part_3/Group_7.zip",
+   "size_bytes": 547108793,
+   "sha256": "5bfc5cbe0e9672b8f1dbd5262f2c7c016520275c676918d58392ac8211b71a00"
+  },
+  {
+   "dataset": "Oxford_Path-Dependent_Degradation_Dataset",
+   "path": "Oxford_Path-Dependent_Degradation_Dataset/Part_3/Group_8.zip",
+   "size_bytes": 577349474,
+   "sha256": "64aa51c5d2a817c3205b50696a6a428d971466206a9441dfc0af55515f46a04f"
+  },
+  {
+   "dataset": "Oxford_Path-Dependent_Degradation_Dataset",
+   "path": "Oxford_Path-Dependent_Degradation_Dataset/Part_3/Group_9.zip",
+   "size_bytes": 557518605,
+   "sha256": "b8ecd2449a7cde82d6bc443e6d0af511dc593cde084eab294920cd822aaa7ac3"
+  },
+  {
+   "dataset": "Oxford_Path-Dependent_Degradation_Dataset",
+   "path": "Oxford_Path-Dependent_Degradation_Dataset/Part_3/Guide_to_Datafiles_3.pdf",
+   "size_bytes": 103973,
+   "sha256": "44c98f9348874c95f16ad6f3be11c4246807ef3beaadff1168deb629ce8c6f71"
+  },
+  {
+   "dataset": "Oxford_Path-Dependent_Degradation_Dataset",
+   "path": "Oxford_Path-Dependent_Degradation_Dataset/Part_3/Guide_to_Datafiles_3.xlsx",
+   "size_bytes": 13380,
+   "sha256": "4b1dde65eda4f43138037748704ec87a2c9c456e64ddd83518fb0e7e63adf5b5"
+  },
+  {
+   "dataset": "Oxford_Path-Dependent_Degradation_Dataset",
+   "path": "Oxford_Path-Dependent_Degradation_Dataset/Part_3/Readme.txt",
+   "size_bytes": 4746,
+   "sha256": "c42db6dc02f854dd2c19eb272f5e61204e42c47e17dd1a034f7f775df852b43c"
+  },
+  {
+   "dataset": "Oxford_Path-Dependent_Degradation_Dataset",
+   "path": "Oxford_Path-Dependent_Degradation_Dataset/Readme.txt",
+   "size_bytes": 4641,
+   "sha256": "59489534eaa5cddd2cef74b057855d2074bbef802d3aa12db6e082f9886dc59c"
+  },
+  {
+   "dataset": "Stanford_2026_Dataset",
+   "path": "Stanford_2026_Dataset/j2sn4-osfstorage-archive.zip",
+   "size_bytes": 59802126,
+   "sha256": "ec5a4aa0e9d97ee7ba7a1c2c0959b9a6cf04fb8cc50bae260e8e09496db4f9cd"
+  }
+ ]
+}

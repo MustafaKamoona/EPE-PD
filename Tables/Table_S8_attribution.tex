@@ -1,0 +1,39 @@
+\begin{table}[H]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\caption{Sensitivity of the observable/latent attribution of counterfactual divergence (model).}
+\label{tab:S_attribution}
+\begin{tabular}{>{\raggedright\arraybackslash}p{3.6cm}rrrrrrr}
+\toprule
+Model; pairs & \makecell[rb]{Cell pairs \\ (origin pairs)} & \makecell[rb]{Median \\ $D_{\mathrm{inc,max}}$} & \makecell[rb]{Latent \\ share} & \makecell[rb]{Latent share, \\ worst future} & \makecell[rb]{|Interaction| \\ / divergence} & \makecell[rb]{Passivation \\ only} & \makecell[rb]{Kinetic state \\ without $\ell$} \\
+\midrule
+\multicolumn{8}{l}{\textit{selected (SEI with renewal)}} \\
+same protocol & 24 (114) & 0.05 & \makecell[rt]{23 \\ {}[6, 43]} & 24 \% & 0.32 & 0.06 & 0.36 \\
+same duty, other period & 33 (124) & 0.12 & \makecell[rt]{14 \\ {}[5, 32]} & 14 \% & 0.25 & 0.21 & 0.17 \\
+different protocol & 269 (739) & 0.45 & \makecell[rt]{61 \\ {}[52, 69]} & 56 \% & 0.41 & 0.82 & 0.12 \\
+different protocol, with a G6 cell & 27 (171) & 0.81 & \makecell[rt]{78 \\ {}[74, 81]} & 73 \% & 0.03 & 0.77 & 0.12 \\
+different protocol, without G6 & 242 (568) & 0.40 & \makecell[rt]{57 \\ {}[50, 65]} & 52 \% & 0.50 & 0.84 & 0.12 \\
+\multicolumn{8}{l}{\textit{SEI without renewal}} \\
+same protocol & 24 (114) & 0.06 & \makecell[rt]{37 \\ {}[16, 54]} & 37 \% & 0.37 & -- & -- \\
+same duty, other period & 33 (124) & 0.19 & \makecell[rt]{28 \\ {}[16, 43]} & 26 \% & 0.39 & -- & -- \\
+different protocol & 269 (739) & 0.55 & \makecell[rt]{72 \\ {}[64, 78]} & 74 \% & 0.34 & -- & -- \\
+different protocol, with a G6 cell & 27 (171) & 0.82 & \makecell[rt]{82 \\ {}[78, 86]} & 83 \% & 0.06 & -- & -- \\
+different protocol, without G6 & 242 (568) & 0.48 & \makecell[rt]{70 \\ {}[62, 76]} & 72 \% & 0.39 & -- & -- \\
+\multicolumn{8}{l}{\textit{exposure resistance law}} \\
+same protocol & 24 (114) & 0.04 & \makecell[rt]{4 \\ {}[2, 9]} & 4 \% & 0.12 & -- & -- \\
+same duty, other period & 33 (124) & 0.11 & \makecell[rt]{9 \\ {}[2, 24]} & 8 \% & 0.19 & -- & -- \\
+different protocol & 269 (739) & 0.36 & \makecell[rt]{48 \\ {}[34, 60]} & 46 \% & 0.51 & -- & -- \\
+different protocol, with a G6 cell & 27 (171) & 0.68 & \makecell[rt]{75 \\ {}[71, 78]} & 69 \% & 0.05 & -- & -- \\
+different protocol, without G6 & 242 (568) & 0.28 & \makecell[rt]{41 \\ {}[32, 51]} & 41 \% & 0.62 & -- & -- \\
+\multicolumn{8}{l}{\textit{selected model, origin-pair weighting (sensitivity)}} \\
+same protocol & 24 (114) & 0.05 & \makecell[rt]{18 \\ {}[7, 38]} & 18 \% & 0.27 &  &  \\
+same duty, other period & 33 (124) & 0.12 & \makecell[rt]{10 \\ {}[6, 23]} & 10 \% & 0.22 &  &  \\
+different protocol & 269 (739) & 0.45 & \makecell[rt]{63 \\ {}[49, 74]} & 58 \% & 0.29 &  &  \\
+different protocol, with a G6 cell & 27 (171) & 0.81 & \makecell[rt]{80 \\ {}[76, 85]} & 76 \% & 0.03 &  &  \\
+different protocol, without G6 & 242 (568) & 0.40 & \makecell[rt]{53 \\ {}[47, 60]} & 48 \% & 0.44 &  &  \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\parbox{\linewidth}{\scriptsize Model-based interpretation, not a measurement. Counterfactual $D_{\mathrm{inc,max}}(200\,\mathrm{d})$ of the matched origin pairs of Table 5 under the nine common futures. Latent share: $\sum\phi_K / \sum D$ of the two-factor Shapley decomposition into the observable state $O$ (degradation modes, resistance profile, performance at the origin) and the latent model state $K$ (consumed lithium, passivation state $\ell$, active-material losses, exposures reconstructed from the measured history), over pairs and futures; worst future: the future with the largest divergence of each pair only. Aggregation: records (origin pair $\times$ future) weighted so that every physical cell pair has equal total weight, divided equally over its origin pairs and futures; 95 \% vertex-bootstrap intervals over cells (2000 resamples). Interaction: $f_{OK} - f_O - f_K$ (mean over both base cells), which the Shapley values split equally. Passivation only / kinetic state without $\ell$: divergence caused by replacing only $\ell$, or every latent quantity except $\ell$, by that of the other cell (one at a time, relative to $\sum D$). Without renewal, $\ell$ is fixed by the consumed lithium and is not swapped separately.}
+\end{table}

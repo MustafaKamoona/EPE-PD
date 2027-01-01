@@ -1,0 +1,21 @@
+\begin{table}[H]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\caption{Measurement-dependent predictive ambiguity (model).}
+\label{tab:S_ladder}
+\begin{tabular}{>{\raggedright\arraybackslash}p{3.4cm}rrrr}
+\toprule
+Information level & \makecell[rb]{Median \\ members} & \makecell[rb]{Median $P_{\mathrm{equiv}}$ \\ {}[95 \% CI]} & \makecell[rb]{Median \\ $\Gamma_L^{95}$} & \makecell[rb]{Median \\ sample range} \\
+\midrule
+L1: capacity & 17594 & 0.65 [0.63, 0.67] & 1.83 & 4.59 \\
+L2: + resistance & 4087 & 0.69 [0.68, 0.73] & 1.75 & 3.86 \\
+L3: + voltage features & 1032 & 0.72 [0.70, 0.75] & 1.69 & 3.28 \\
+L4: + degradation modes & 952 & 0.72 [0.70, 0.76] & 1.66 & 3.23 \\
+H: capacity + history & 537 & 0.88 [0.86, 0.89] & 1.35 & 2.82 \\
+L4 + history & 87 & 0.93 [0.92, 0.94] & 1.21 & 2.02 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\parbox{\linewidth}{\scriptsize Virtual population of 200 000 members and 400 targets; the model columns are medians over the 387 targets with at least 10 members at every level (common support; 3.2 \% of all targets have fewer members at level L4 + history), with 95 \% intervals from resampling the targets. Members: size of the feasible set. $P_{\mathrm{equiv}}$: probability that a feasible member stays within the tolerance of the target for 200 d (worst case over futures). $\Gamma_L^{95}$: 95 \% quantile of the divergence between two feasible members (tolerance units, worst case over futures, first 200 d); sample range: largest divergence between two members, a lower bound of the prognostic diameter that grows with the number of members. The real-cell check of the feasible sets is given in Table S10.}
+\end{table}

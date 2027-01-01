@@ -1,0 +1,29 @@
+\begin{table}[H]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\caption{Reduced-order model parameters.}
+\label{tab:S_parameters}
+\begin{tabularx}{\linewidth}{l>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}p{1.7cm}rll>{\raggedright\arraybackslash}p{1.6cm}}
+\toprule
+Symbol & Meaning & Units & Estimate & \makecell[lb]{Bootstrap \\ 95 \%} & \makecell[lb]{LOGO \\ range} & Note \\
+\midrule
+$k_{\mathrm{rest}}$ & SEI growth constant, storage at 90 \% SoC & mAh d$^{-1/2}$ & 1.75 & [1.04, 2.02] & [0.1, 2.13] & LOGO at bound \\
+$k_{\mathrm{float}}$ & SEI growth constant, float at 4.2 V & mAh d$^{-1/2}$ & 0.904 & [0.1, 1.69] & [0.1, 1.84] & boot., LOGO at bound \\
+$k_{\mathrm{cyc}}$ & SEI growth constant during cycling (CC charge) & mAh d$^{-1/2}$ & 3.06 & [2.54, 4.56] & [1.96, 5.69] &  \\
+$k_{\mathrm{CV}}$ & multiplier of $k_{\mathrm{cyc}}$ for CC-CV charging & -- & 2.87 & [1.99, 3.45] & [1.77, 4.47] &  \\
+$\ell_0$ & initial passivation state (lithium in the intact SEI) & mAh & 1 & [1, 1] & [1, 1] & at lower bound \\
+$a_{\mathrm{p}}$ & PE active-material loss per equivalent full cycle & $10^{-4}$ EFC$^{-1}$ & 1.02 & [0.658, 1.21] & [0.583, 1.34] &  \\
+$a_{\mathrm{n}}$ & NE active-material loss per equivalent full cycle & $10^{-4}$ EFC$^{-1}$ & 2.74 & [2.24, 3.12] & [2.28, 3.44] &  \\
+$b_{\mathrm{p}}$ & PE active-material loss per SEI lithium loss (relative to $Q_{\mathrm{nom}}$) & -- & 1.77 & [1.55, 2.13] & [1.54, 2.31] &  \\
+$b_{\mathrm{n}}$ & NE active-material loss per SEI lithium loss (relative to $Q_{\mathrm{nom}}$) & -- & 2.08 & [1.68, 2.61] & [1.69, 2.62] &  \\
+$\gamma$ & SEI renewal per Ah of throughput (passivation memory) & $10^{-3}$ Ah$^{-1}$ & 2.31 & [1.76, 3.26] & [1.67, 3.05] &  \\
+$\theta_n$ & lithiation of the lost graphite & -- & 0.5 & -- & -- & fixed (0.2--0.8 tested) \\
+$\rho_{\mathrm{LLI}}$ & resistance increase per unit lithium loss (fraction of the lithium inventory) & m$\Omega$ & 189 & [0, 404] & [0, 396] & boot., LOGO at bound \\
+$\rho_{\mathrm{PE}}$ & resistance increase per unit PE area term $1/(1-m_{\mathrm{p}})-1$ & m$\Omega$ & 216 & [0, 425] & [0, 427] & boot., LOGO at bound \\
+$\rho_{\mathrm{NE}}$ & resistance increase per unit NE area term $1/(1-m_{\mathrm{n}})-1$ & m$\Omega$ & 0 & [0, 0] & [0, 0] & at lower bound \\
+\bottomrule
+\end{tabularx}
+\par\smallskip
+\parbox{\linewidth}{\scriptsize Calibrated on the pre-knee Oxford degradation modes (NCR18650BD, 24 \textdegree{}C). Bootstrap: cell-level resampling; LOGO range: estimates with one protocol group held out. Selected resistance law: $\Delta R_{50} = \rho_{\mathrm{LLI}}\,\Delta x_{\mathrm{LLI}} + \rho_{\mathrm{PE}}\,\Delta[1/(1-m_{\mathrm{p}})-1] + \rho_{\mathrm{NE}}\,\Delta[1/(1-m_{\mathrm{n}})-1]$, fitted by non-negative least squares to the 50 \% SoC pulse resistance ($x_{\mathrm{LLI}}$: lithium loss as a fraction of the lithium inventory; $m$: active-material loss fraction). 'At bound': the estimate, the lower bootstrap quantile (boot.) or the lowest LOGO estimate lies at the lower parameter bound.}
+\end{table}

@@ -1,0 +1,9 @@
+# Text files are stored with LF line endings; figures are binary.
+* text=auto eol=lf
+*.pdf binary
+*.png binary
+*.npy binary
+*.parquet binary
+*.zip binary
+# Model parameters are kept byte-identical to the archived research data (checksummed).
+Models/** -text

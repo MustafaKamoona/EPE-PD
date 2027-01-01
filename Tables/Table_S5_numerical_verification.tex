@@ -1,0 +1,20 @@
+\begin{table}[H]
+\centering
+\footnotesize
+\caption{Numerical verification of the models.}
+\label{tab:S_numerics}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}p{6.0cm}}
+\toprule
+Check & Result \\
+\midrule
+storage step: closed form vs implicit Radau solver & max. abs. error 3.7e-15 Ah \\
+operator splitting, observed order (step $h \to h/2$) & 1.75--1.98 (theoretical 2) \\
+splitting error at $h$ = 0.0625 d & 3.0e-08 Ah (lithium loss) \\
+change of the modes, $h$ = 0.25 d vs 0.03125 d & 5.7e-06 (fraction) \\
+monotonicity of lithium loss and active-material loss & max. decrease 0 \\
+counterfactual grid (600 vs 3000 time points) & max. change of the weighted increment 0.015 \\
+infeasible counterfactual nodes & 0 of 79515 \\
+run time (calibration and validation, 14 workers) & 169 s \\
+\bottomrule
+\end{tabularx}
+\end{table}

@@ -1,0 +1,25 @@
+\begin{table}[H]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{5pt}
+\caption{Global sensitivity of the counterfactual divergence.}
+\label{tab:S_sobol}
+\begin{tabular}{>{\raggedright\arraybackslash}p{3.4cm}rrr}
+\toprule
+Input & $S_1$ & $S_T$ & \makecell[rb]{$S_T$ \\ capacity} \\
+\midrule
+$u_r$, cell a & 0.02 [$-$0.03, 0.06] & 0.32 [0.23, 0.42] & 0.00 \\
+$u_r$, cell b & 0.05 [0.00, 0.10] & 0.30 [0.22, 0.38] & 0.00 \\
+future duty & 0.15 [0.11, 0.19] & 0.25 [0.18, 0.31] & 0.22 \\
+$u_s$, cell b & 0.03 [$-$0.01, 0.07] & 0.16 [0.12, 0.21] & 0.36 \\
+$u_s$, cell a & 0.02 [$-$0.01, 0.05] & 0.15 [0.11, 0.19] & 0.38 \\
+$\rho_{\mathrm{LLI}}$ & 0.04 [0.02, 0.06] & 0.11 [0.08, 0.14] & 0.00 \\
+$\rho_{\mathrm{PE}}$ & 0.05 [0.02, 0.07] & 0.10 [0.07, 0.13] & 0.00 \\
+history b, CC-CV share & 0.01 [$-$0.01, 0.03] & 0.06 [0.04, 0.07] & 0.21 \\
+future CC-CV share & 0.03 [0.01, 0.05] & 0.06 [0.04, 0.07] & 0.08 \\
+history a, CC-CV share & 0.02 [0.00, 0.04] & 0.05 [0.04, 0.07] & 0.23 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\parbox{\linewidth}{\scriptsize Saltelli sampling with 1024 base samples over 29 inputs (history and future duty limited to the validated range $\leq 1/6$); output: counterfactual $D_{\mathrm{inc,max}}(200\,\mathrm{d})$; the ten inputs with the largest total index $S_T$ are shown. $S_1$: first-order index. $S_T$ capacity: total index for the capacity component of the divergence alone. Intervals: 95 \% bootstrap. The heterogeneity multipliers $u_r$ (resistance growth) and $u_s$ (SEI growth) enter as quantiles of their estimated between-cell distributions (2.5--97.5 \%), varied independently.}
+\end{table}

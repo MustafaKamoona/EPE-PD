@@ -1,0 +1,10 @@
+Study,Focus,Evidence or finding,EPE-PD research question
+"Khan et al. (2026), doi:10.1016/j.dib.2025.112282",Impedance,Spectra at five SOC levels for 22 cells,Can impedance distinguish cells at matched SOH?
+"Raj et al. (2020), doi:10.1002/batt.202000160",Path dependence,Alternation period affected aging at C/2 more than at C/4,How long do pairs with different alternation periods remain equivalent?
+"Wang et al. (2026), doi:10.3390/batteries12080313",Electrode diagnosis,Pronounced path dependence of LAM_NE,Do degradation modes distinguish pairs with similar voltage features?
+"Ramasubramanian et al. (2025), doi:10.1016/j.est.2025.119113",Degradation paths,Three degradation regimes across 24 aging conditions,How often do replicates diverge within 70 cycles?
+"Li et al. (2025), doi:10.1038/s41467-025-57968-3",Model validation,Similar capacity and resistance fits but different degradation modes,How sensitive is predicted divergence to model structure?
+"Lin and Khoo (2024), doi:10.1016/j.jpowsour.2024.234446",Identifiability,Degradation-mode sensitivity depends on the SOC range,How much ambiguity remains as diagnostics are added?
+"Wang et al. (2026), doi:10.1016/j.jpowsour.2025.238754",Coupled aging,Coupled cycling and calendar aging in Oxford cells,How much divergence is attributed to history-dependent model states?
+"Movahedi et al. (2024), doi:10.1016/j.ifacol.2025.01.072",Health estimation,Different simulated lifetimes at identical electrode-specific health,How does additional information affect predictive equivalence?
+"Ye et al. (2026), doi:10.1016/j.apenergy.2026.128359",Second-life aging,Divergent aging after six first-life histories at similar SOH,When does a matched pair first exceed a performance tolerance?

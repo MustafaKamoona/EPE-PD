@@ -1,0 +1,7 @@
+Information level,Median members,Median P_equiv [95 % CI],Median Γ_L^95,Median sample range
+L1: capacity,17594,"0.65 [0.63, 0.67]",1.83,4.59
+L2: + resistance,4087,"0.69 [0.68, 0.73]",1.75,3.86
+L3: + voltage features,1032,"0.72 [0.70, 0.75]",1.69,3.28
+L4: + degradation modes,952,"0.72 [0.70, 0.76]",1.66,3.23
+H: capacity + history,537,"0.88 [0.86, 0.89]",1.35,2.82
+L4 + history,87,"0.93 [0.92, 0.94]",1.21,2.02

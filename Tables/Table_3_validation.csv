@@ -1,0 +1,19 @@
+Model: quantity,Held-out groups (A),Early-life training (B),Persistence (A / B)
+-- Observation model (C/2 discharge from the measured state),,,
+SPM-R: voltage (median RMSE),44 mV,-,-
+SPM-R: Δq from the modes,1.13 pp,-,-
+OCV-R: voltage (median RMSE),70 mV,-,-
+OCV-R: Δq from the modes,1.14 pp,-,-
+-- Degradation model (ROM) and alternatives,,,
+ROM: LLI,1.15 pp,-,9.53 pp
+ROM: LAM_PE,1.07 pp,-,7.87 pp
+ROM: LAM_NE,2.06 pp,-,13.34 pp
+ROM: Δq,2.54 pp,2.36 pp,12.75 / 14.63 pp
+ROM + GP residual: Δq,2.77 pp,2.53 pp,-
+GBM (data only): Δq,1.88 pp,5.64 pp,-
+ROM: Δe,2.89 pp,2.80 pp,15.13 / 17.45 pp
+ROM + GP residual: Δe,3.32 pp,2.87 pp,-
+GBM (data only): Δe,2.16 pp,6.77 pp,-
+ROM: Δr,15.37 %,16.02 %,56.61 / 66.85 %
+ROM + GP residual: Δr,20.14 %,19.08 %,-
+GBM (data only): Δr,17.40 %,36.07 %,-

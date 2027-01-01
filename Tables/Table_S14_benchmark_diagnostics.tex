@@ -1,0 +1,38 @@
+\begin{table}[H]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\caption{Benchmark diagnostics: paired comparisons, the dependence of the stochastic score on the noise model, and design composition.}
+\label{tab:S_bench_diag}
+\begin{tabular}{>{\raggedright\arraybackslash}p{6.2cm}rrr}
+\toprule
+Quantity & 50 d & 100 d & 200 d \\
+\midrule
+\multicolumn{4}{l}{\textit{Paired AUC differences, label $D_{\mathrm{inc,max}}(H) > 1$}} \\
+stochastic $-$ noise-only null & \makecell[rt]{0.03 \\ {}[$-$0.10, 0.23]} & \makecell[rt]{0.06 \\ {}[$-$0.07, 0.21]} & \makecell[rt]{0.00 \\ {}[$-$0.13, 0.18]} \\
+stochastic $-$ SOH difference & \makecell[rt]{0.00 \\ {}[$-$0.40, 0.47]} & \makecell[rt]{0.10 \\ {}[$-$0.20, 0.47]} & \makecell[rt]{0.07 \\ {}[$-$0.25, 0.44]} \\
+deterministic $-$ SOH difference & \makecell[rt]{0.09 \\ {}[$-$0.35, 0.49]} & \makecell[rt]{0.20 \\ {}[$-$0.12, 0.52]} & \makecell[rt]{0.10 \\ {}[$-$0.23, 0.43]} \\
+deterministic $-$ noise-only null & \makecell[rt]{0.11 \\ {}[$-$0.18, 0.37]} & \makecell[rt]{0.16 \\ {}[$-$0.14, 0.37]} & \makecell[rt]{0.03 \\ {}[$-$0.32, 0.31]} \\
+state distance $-$ SOH difference & \makecell[rt]{$-$0.07 \\ {}[$-$0.45, 0.31]} & \makecell[rt]{0.13 \\ {}[$-$0.16, 0.46]} & \makecell[rt]{$-$0.12 \\ {}[$-$0.52, 0.27]} \\
+history (age) $-$ SOH difference & \makecell[rt]{0.00 \\ {}[$-$0.30, 0.37]} & \makecell[rt]{0.10 \\ {}[$-$0.15, 0.42]} & \makecell[rt]{0.08 \\ {}[$-$0.30, 0.44]} \\
+\multicolumn{4}{l}{\textit{Paired AUC differences, label beyond noise}} \\
+stochastic $-$ SOH difference & \makecell[rt]{$-$0.11 \\ {}[$-$0.55, 0.23]} & \makecell[rt]{$-$0.11 \\ {}[$-$0.56, 0.36]} & \makecell[rt]{$-$0.09 \\ {}[$-$0.36, 0.22]} \\
+deterministic $-$ SOH difference & \makecell[rt]{$-$0.05 \\ {}[$-$0.53, 0.33]} & \makecell[rt]{$-$0.01 \\ {}[$-$0.51, 0.43]} & \makecell[rt]{$-$0.02 \\ {}[$-$0.41, 0.44]} \\
+state distance $-$ SOH difference & \makecell[rt]{$-$0.16 \\ {}[$-$0.49, 0.08]} & \makecell[rt]{$-$0.10 \\ {}[$-$0.46, 0.31]} & \makecell[rt]{$-$0.25 \\ {}[$-$0.66, 0.27]} \\
+history (age) $-$ SOH difference & \makecell[rt]{0.02 \\ {}[$-$0.47, 0.39]} & \makecell[rt]{$-$0.03 \\ {}[$-$0.48, 0.35]} & \makecell[rt]{$-$0.18 \\ {}[$-$0.70, 0.35]} \\
+\multicolumn{4}{l}{\textit{Why the stochastic score follows the noise-only null ($D > 1$)}} \\
+Spearman: stochastic vs noise-only & 0.93 & 0.93 & 0.88 \\
+median deterministic $D_{\mathrm{inc,max}}$ & 0.06 & 0.11 & 0.17 \\
+90th percentile deterministic $D_{\mathrm{inc,max}}$ & 0.20 & 0.36 & 0.53 \\
+Spearman: noise-only vs number of tests & 0.62 & 0.47 & 0.30 \\
+intercept-only model, grouped CV ($D > 1$) & 0.18 & 0.26 & 0.28 \\
+intercept-only model, grouped CV (beyond noise) & 0.12 & 0.17 & 0.14 \\
+\multicolumn{4}{l}{\textit{Prevalence and stochastic-score AUC within designs ($D > 1$)}} \\
+replicates & 0.14 / 0.37 & 0.24 / 0.57 & 0.38 / 0.63 \\
+same protocol, shifted origin & 0.12 / 0.61 & 0.29 / 0.57 & 0.31 / 0.60 \\
+same duty, other period & 0.29 / 0.49 & 0.57 / 0.55 & 0.67 / 0.64 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\parbox{\linewidth}{\scriptsize Paired differences: AUC of the first minus the second score on the common support of Tables 6 and S13 (records scored by every score), with 95 \% vertex-bootstrap intervals over cells (2000 resamples, the same resamples for both scores and for all comparisons). Score-dependence rows (Spearman correlations and deterministic-score quantiles) use all records with both EPE-PD scores (225, 197, 144 records at 50, 100, 200 d); the intercept-only rows use the common evaluation sets (218, 190, 137 records). Intercept-only model: a constant prediction equal to the training prevalence under leave-one-group-out cross-validation; its AUC below 0.5 shows the artifact of pooling out-of-group predictions when the prevalence differs between groups, which also lowers the AUC of the logistic model. Within designs: prevalence / AUC of the stochastic EPE-PD score.}
+\end{table}

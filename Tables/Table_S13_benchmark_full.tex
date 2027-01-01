@@ -1,0 +1,40 @@
+\begin{table}[H]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\caption{Benchmark of equivalence scores for both labels and all horizons.}
+\label{tab:S_benchmark}
+\begin{tabular}{>{\raggedright\arraybackslash}p{3.0cm}rrrrrr}
+\toprule
+Score & \makecell[rb]{AUC \\ 50 d} & \makecell[rb]{AUC \\ 100 d} & \makecell[rb]{AUC \\ 200 d} & \makecell[rb]{Brier \\ 50 d} & \makecell[rb]{Brier \\ 100 d} & \makecell[rb]{Brier \\ 200 d} \\
+\midrule
+\multicolumn{7}{l}{\textit{Label: $D_{\mathrm{inc,max}}(H) > 1$}} \\
+EPE-PD, stochastic & \makecell[rt]{0.56 \\ {}[0.24, 0.87]} & \makecell[rt]{0.63 \\ {}[0.39, 0.88]} & \makecell[rt]{0.63 \\ {}[0.40, 0.89]} & 0.240 & 0.261 & 0.257 \\
+EPE-PD, deterministic & \makecell[rt]{0.64 \\ {}[0.29, 0.90]} & \makecell[rt]{0.73 \\ {}[0.50, 0.91]} & \makecell[rt]{0.66 \\ {}[0.38, 0.90]} & -- & -- & -- \\
+noise-only null & \makecell[rt]{0.53 \\ {}[0.23, 0.85]} & \makecell[rt]{0.57 \\ {}[0.36, 0.84]} & \makecell[rt]{0.63 \\ {}[0.39, 0.87]} & 0.204 & 0.276 & 0.267 \\
+state distance (L4) & \makecell[rt]{0.48 \\ {}[0.23, 0.78]} & \makecell[rt]{0.65 \\ {}[0.44, 0.86]} & \makecell[rt]{0.44 \\ {}[0.18, 0.73]} & -- & -- & -- \\
+degradation modes & \makecell[rt]{0.51 \\ {}[0.26, 0.79]} & \makecell[rt]{0.59 \\ {}[0.39, 0.84]} & \makecell[rt]{0.58 \\ {}[0.32, 0.82]} & -- & -- & -- \\
+voltage features & \makecell[rt]{0.53 \\ {}[0.22, 0.86]} & \makecell[rt]{0.68 \\ {}[0.46, 0.88]} & \makecell[rt]{0.54 \\ {}[0.26, 0.79]} & -- & -- & -- \\
+resistance & \makecell[rt]{0.48 \\ {}[0.26, 0.75]} & \makecell[rt]{0.63 \\ {}[0.43, 0.88]} & \makecell[rt]{0.41 \\ {}[0.18, 0.65]} & -- & -- & -- \\
+history (age) & \makecell[rt]{0.56 \\ {}[0.33, 0.78]} & \makecell[rt]{0.62 \\ {}[0.39, 0.86]} & \makecell[rt]{0.63 \\ {}[0.38, 0.88]} & -- & -- & -- \\
+history (EFC) & \makecell[rt]{0.48 \\ {}[0.24, 0.78]} & \makecell[rt]{0.59 \\ {}[0.37, 0.85]} & \makecell[rt]{0.60 \\ {}[0.33, 0.86]} & -- & -- & -- \\
+SOH difference & \makecell[rt]{0.55 \\ {}[0.32, 0.75]} & \makecell[rt]{0.53 \\ {}[0.34, 0.72]} & \makecell[rt]{0.56 \\ {}[0.35, 0.78]} & -- & -- & -- \\
+logistic (grouped CV) & \makecell[rt]{0.18 \\ {}[0.05, 0.39]} & \makecell[rt]{0.49 \\ {}[0.31, 0.69]} & \makecell[rt]{0.50 \\ {}[0.25, 0.79]} & 0.279 & 0.340 & 0.302 \\
+prevalence only & 0.50 & 0.50 & 0.50 & 0.170 & 0.246 & 0.249 \\
+\multicolumn{7}{l}{\textit{Label: divergence beyond the noise-only null (95 \% quantile)}} \\
+EPE-PD, stochastic & \makecell[rt]{0.45 \\ {}[0.16, 0.67]} & \makecell[rt]{0.45 \\ {}[0.18, 0.78]} & \makecell[rt]{0.50 \\ {}[0.23, 0.78]} & 0.203 & 0.216 & 0.265 \\
+EPE-PD, deterministic & \makecell[rt]{0.50 \\ {}[0.09, 0.72]} & \makecell[rt]{0.55 \\ {}[0.17, 0.82]} & \makecell[rt]{0.57 \\ {}[0.31, 0.85]} & -- & -- & -- \\
+state distance (L4) & \makecell[rt]{0.39 \\ {}[0.18, 0.58]} & \makecell[rt]{0.47 \\ {}[0.25, 0.75]} & \makecell[rt]{0.34 \\ {}[0.07, 0.73]} & -- & -- & -- \\
+degradation modes & \makecell[rt]{0.45 \\ {}[0.19, 0.73]} & \makecell[rt]{0.44 \\ {}[0.19, 0.72]} & \makecell[rt]{0.42 \\ {}[0.17, 0.73]} & -- & -- & -- \\
+voltage features & \makecell[rt]{0.41 \\ {}[0.17, 0.61]} & \makecell[rt]{0.44 \\ {}[0.17, 0.72]} & \makecell[rt]{0.37 \\ {}[0.10, 0.73]} & -- & -- & -- \\
+resistance & \makecell[rt]{0.46 \\ {}[0.24, 0.75]} & \makecell[rt]{0.53 \\ {}[0.31, 0.81]} & \makecell[rt]{0.33 \\ {}[0.10, 0.76]} & -- & -- & -- \\
+history (age) & \makecell[rt]{0.57 \\ {}[0.27, 0.79]} & \makecell[rt]{0.53 \\ {}[0.25, 0.76]} & \makecell[rt]{0.41 \\ {}[0.10, 0.77]} & -- & -- & -- \\
+history (EFC) & \makecell[rt]{0.40 \\ {}[0.06, 0.73]} & \makecell[rt]{0.42 \\ {}[0.12, 0.74]} & \makecell[rt]{0.37 \\ {}[0.12, 0.77]} & -- & -- & -- \\
+SOH difference & \makecell[rt]{0.55 \\ {}[0.31, 0.83]} & \makecell[rt]{0.57 \\ {}[0.33, 0.83]} & \makecell[rt]{0.59 \\ {}[0.28, 0.87]} & -- & -- & -- \\
+logistic (grouped CV) & \makecell[rt]{0.17 \\ {}[0.03, 0.57]} & \makecell[rt]{0.18 \\ {}[0.03, 0.45]} & \makecell[rt]{0.15 \\ {}[0.02, 0.63]} & 0.207 & 0.278 & 0.365 \\
+prevalence only & 0.50 & 0.50 & 0.50 & 0.126 & 0.156 & 0.212 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\parbox{\linewidth}{\scriptsize Oxford records with a common future protocol, observed for at least $H$ days: 218 records from 54 cell pairs, 190 records from 52 cell pairs, 137 records from 42 cell pairs at 50, 100 and 200 d. Prevalence of $D_{\mathrm{inc,max}}(H) > 1$: 0.22 / 0.43 / 0.54; beyond noise: 0.15 / 0.19 / 0.31. The beyond-noise label compares the measured divergence with the 95 \% quantile of the record's own noise-only null (identical cells observed at the record's test times), so the noise-only score defines this label and is not listed for it. AUC with 95 \% vertex-bootstrap intervals over cells (weights: 1 / records of the cell pair); Brier score for probabilistic scores only; prevalence only: constant prediction equal to the prevalence. The logistic model uses leave-one-group-out cross-validation.}
+\end{table}

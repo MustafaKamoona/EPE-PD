@@ -1,0 +1,45 @@
+Band; level,Origins (cells),Coverage [95 % CI],Width q (pp),Width r (pp),Width e (pp),\lambda_q / \lambda_r / \lambda_e (median)
+-- Primary: origins with a band at every level in all three variants,,,,,,
+"heterogeneity, L1",90 (25),"0.73 [0.65, 0.80]",1.8,34.6,2.3,-
+"heterogeneity, L2",90 (25),"0.69 [0.60, 0.75]",1.9,19.5,2.2,-
+"heterogeneity, L3",90 (25),"0.70 [0.61, 0.78]",2.0,15.1,2.4,-
+"heterogeneity, L4",90 (25),"0.69 [0.60, 0.78]",2.1,16.1,2.4,-
+"+ protocol error, L1",90 (25),"0.82 [0.77, 0.87]",2.2,35.8,2.7,-
+"+ protocol error, L2",90 (25),"0.78 [0.72, 0.83]",2.2,22.0,2.7,-
+"+ protocol error, L3",90 (25),"0.78 [0.71, 0.83]",2.5,16.9,2.8,-
+"+ protocol error, L4",90 (25),"0.78 [0.70, 0.83]",2.7,18.7,3.0,-
+"heterogeneity, calibrated, L1",90 (25),"0.87 [0.83, 0.90]",3.6,29.0,3.8,2.04 / 0.86 / 1.71
+"heterogeneity, calibrated, L2",90 (25),"0.87 [0.80, 0.92]",3.5,22.0,3.8,1.97 / 1.16 / 1.79
+"heterogeneity, calibrated, L3",90 (25),"0.86 [0.79, 0.92]",3.4,18.9,4.1,1.73 / 1.30 / 1.81
+"heterogeneity, calibrated, L4",90 (25),"0.87 [0.81, 0.93]",3.7,20.3,4.0,1.83 / 1.26 / 1.70
+"-- Sensitivity: origins with a band at every level, per variant",,,,,,
+"heterogeneity, L1",94 (25),"0.73 [0.65, 0.79]",1.8,34.6,2.3,-
+"heterogeneity, L2",94 (25),"0.69 [0.60, 0.75]",1.9,19.5,2.2,-
+"heterogeneity, L3",94 (25),"0.70 [0.61, 0.78]",2.0,15.3,2.4,-
+"heterogeneity, L4",94 (25),"0.69 [0.61, 0.77]",2.1,16.2,2.4,-
+"+ protocol error, L1",96 (25),"0.82 [0.77, 0.87]",2.2,35.3,2.7,-
+"+ protocol error, L2",96 (25),"0.78 [0.71, 0.83]",2.2,21.9,2.7,-
+"+ protocol error, L3",96 (25),"0.78 [0.71, 0.83]",2.5,17.4,2.9,-
+"+ protocol error, L4",96 (25),"0.77 [0.70, 0.82]",2.6,18.7,3.0,-
+"heterogeneity, calibrated, L1",94 (25),"0.87 [0.83, 0.90]",3.6,29.0,3.8,2.04 / 0.86 / 1.71
+"heterogeneity, calibrated, L2",94 (25),"0.87 [0.80, 0.92]",3.5,22.0,3.8,1.97 / 1.16 / 1.79
+"heterogeneity, calibrated, L3",94 (25),"0.86 [0.79, 0.92]",3.4,18.9,4.1,1.73 / 1.30 / 1.81
+"heterogeneity, calibrated, L4",94 (25),"0.87 [0.81, 0.93]",3.7,20.3,4.0,1.83 / 1.26 / 1.70
+-- Sensitivity: all origins with a band,,,,,,
+"heterogeneity, L1",211 (25),"0.72 [0.69, 0.76]",1.8,35.4,2.3,-
+"heterogeneity, L2",211 (25),"0.68 [0.64, 0.71]",1.9,15.7,2.2,-
+"heterogeneity, L3",109 (25),"0.69 [0.61, 0.77]",2.0,15.1,2.4,-
+"heterogeneity, L4",94 (25),"0.69 [0.60, 0.77]",2.1,16.2,2.4,-
+"+ protocol error, L1",211 (25),"0.79 [0.76, 0.82]",2.3,36.5,2.8,-
+"+ protocol error, L2",211 (25),"0.75 [0.71, 0.78]",2.4,18.4,2.8,-
+"+ protocol error, L3",109 (25),"0.78 [0.71, 0.84]",2.6,17.4,2.9,-
+"+ protocol error, L4",96 (25),"0.77 [0.69, 0.82]",2.6,18.7,3.0,-
+"heterogeneity, calibrated, L1",211 (25),"0.87 [0.84, 0.90]",3.5,28.5,3.7,2.04 / 0.86 / 1.71
+"heterogeneity, calibrated, L2",211 (25),"0.86 [0.81, 0.90]",3.5,18.4,3.7,1.97 / 1.16 / 1.79
+"heterogeneity, calibrated, L3",109 (25),"0.86 [0.79, 0.91]",3.4,18.6,4.1,1.73 / 1.30 / 1.81
+"heterogeneity, calibrated, L4",94 (25),"0.87 [0.80, 0.93]",3.7,20.3,4.0,1.83 / 1.26 / 1.70
+-- Calibration cost: calibrated / uncalibrated width (median; primary set),,,,,,
+L1; coverage gain 0.14,90 (25),,2.03,0.86,1.70,
+L2; coverage gain 0.18,90 (25),,1.95,1.14,1.75,
+L3; coverage gain 0.17,90 (25),,1.69,1.30,1.78,
+L4; coverage gain 0.18,90 (25),,1.76,1.26,1.63,

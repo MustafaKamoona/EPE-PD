@@ -1,0 +1,25 @@
+\begin{table*}[!htbp]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{2pt}
+\caption{Incremental and absolute equivalence horizons: measured and model counterfactual.}
+\label{tab:horizons}
+\begin{tabular}{>{\raggedright\arraybackslash}p{2.9cm}rrrrrrr}
+\toprule
+Design & \makecell[rb]{Cell pairs \\ (origin pairs)} & $S(100\,\mathrm{d})$ & $S(200\,\mathrm{d})$ & \makecell[rb]{RMST$_{200}$ \\ (d)} & \makecell[rb]{Absolute: \\ violated at \\ origin} & \makecell[rb]{Absolute: \\ $S(200\,\mathrm{d})$} & \makecell[rb]{Absolute: \\ RMST$_{200}$ (d)} \\
+\midrule
+\multicolumn{8}{l}{\textit{Measured (common future protocol; $\varepsilon = 1$)}} \\
+Oxford: replicates & 25 (25) & \makecell[rt]{0.68 \\ {}[0.32, 1.00]} & 0.56 & \makecell[rt]{148 \\ {}[100, 191]} & 0.04 & 0.52 & \makecell[rt]{150 \\ {}[95, 191]} \\
+Oxford: same protocol, shifted origin & 26 (119) & \makecell[rt]{0.65 \\ {}[0.34, 0.92]} & 0.52 & \makecell[rt]{137 \\ {}[79, 181]} & 0.43 & 0.41 & \makecell[rt]{91 \\ {}[33, 150]} \\
+Oxford: same duty, other period & 31 (109) & \makecell[rt]{0.41 \\ {}[0.10, 0.70]} & 0.20 & \makecell[rt]{100 \\ {}[56, 147]} & 0.79 & 0.00 & \makecell[rt]{10 \\ {}[1, 20]} \\
+Bayreuth: replicates ($S$ at 70 aging cycles) & 24 (24) & \makecell[rt]{0.75 \\ {}[0.53, 0.88]} & -- & -- & -- & -- & -- \\
+\multicolumn{8}{l}{\textit{Model counterfactual (SOH-matched origins, worst-case common future)}} \\
+same protocol & 24 (114) & 1.00 & \makecell[rt]{1.00 \\ {}[1.00, 1.00]} & -- & 0.41 & \makecell[rt]{0.56 \\ {}[0.24, 0.83]} & -- \\
+same duty, other period & 33 (124) & 1.00 & \makecell[rt]{0.99 \\ {}[0.95, 1.00]} & -- & 0.79 & \makecell[rt]{0.16 \\ {}[0.02, 0.38]} & -- \\
+different protocol & 269 (739) & 0.98 & \makecell[rt]{0.92 \\ {}[0.80, 1.00]} & -- & 0.89 & \makecell[rt]{0.09 \\ {}[0.04, 0.16]} & -- \\
+all matched pairs & 326 (977) & 0.99 & \makecell[rt]{0.93 \\ {}[0.83, 1.00]} & -- & 0.84 & \makecell[rt]{0.13 \\ {}[0.08, 0.21]} & -- \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\parbox{\linewidth}{\scriptsize Incremental columns: equivalence of the changes since the origin ($D_{\mathrm{inc}}$, Eq. 2); absolute columns: equivalence of the performance itself, including the difference at the origin ($D_{\mathrm{abs}}$). $S(t)$: probability that the pair is still equivalent after $t$ days (measured: weighted Kaplan-Meier, weights 1 / records of the cell pair, with 95 \% vertex-bootstrap intervals; Bayreuth: Kaplan-Meier with a log-log Greenwood interval; model: share of origin pairs whose divergence stays $\leq 1$ up to $t$ under every one of the nine common futures (worst case per origin pair, incremental and absolute alike), each physical cell pair weighted equally and its weight divided equally over its origin pairs, with 95 \% vertex-bootstrap intervals). RMST$_{200}$: restricted mean equivalence horizon up to 200 d. Violated at origin: share of pairs with $D_{\mathrm{abs}}(0) > 1$. Model rows: origin pairs with $|\Delta q_0| \leq 0.25$ pp; cell pairs (origin pairs) in the second column. The observable/latent attribution of the model divergence is given in Table S8.}
+\end{table*}

@@ -1,0 +1,11 @@
+Group,Protocol,Cells,Valid check-ups,Test time (d),EFC,Final q
+G1,1 d CC cycling at C/2 + 5 d rest at 90 % SoC,3,63,905-938,683-725,0.77-0.79
+G2,1 d CC cycling at C/4 + 5 d rest at 90 % SoC,3,37,925-939,408-413,0.81-0.84
+G3,2 d CC cycling at C/2 + 10 d rest at 90 % SoC,3,62,921-926,672-683,0.77-0.78
+G4,2 d CC cycling at C/4 + 10 d rest at 90 % SoC,3,33,935-947,419-424,0.84
+G5,continuous CC cycling at C/2,3,89,272-312,807-1009,0.02-0.25
+G6,calendar aging at 90 % SoC,1,29,857,89,0.94
+G7,1 d CC-CV cycling at C/2 + 5 d rest at 90 % SoC,3,19,345-358,272-288,0.84-0.87
+G8,2 d CC-CV cycling at C/2 + 10 d rest at 90 % SoC,3,24,358,311-312,0.83-0.84
+G9,1 d CC-CV cycling at C/2 + 5 d float at 4.2 V,3,23,358,288-290,0.84-0.88
+G10,2 d CC-CV cycling at C/2 + 10 d float at 4.2 V,3,36,511-563,485-527,0.80-0.82

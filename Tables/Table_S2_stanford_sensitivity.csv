@@ -1,0 +1,21 @@
+Matching window δ (pp),Pairs,Non-equivalent (%)
+"-- Standard spectra, 19 cells",,
+0.25,204,"9 [2, 20]"
+0.50,407,"9 [3, 20]"
+1.00,775,"9 [3, 19]"
+2.00,1373,"11 [4, 20]"
+"-- Including S5-S7 (multi-temperature spectra), 22 cells",,
+0.25,287,"17 [8, 28]"
+0.50,560,"16 [7, 24]"
+1.00,1060,"17 [8, 26]"
+2.00,1875,"18 [10, 27]"
+"-- Feature sets at δ = 0.25 pp, standard spectra, 19 cells",,
+50 and 100 % SoC (primary),204,"9 [2, 20]"
+"0, 50 and 100 % SoC",204,"16 [5, 30]"
+"25, 50, 75 and 100 % SoC",204,"26 [12, 41]"
+all five SoC levels,204,"30 [15, 44]"
+"-- Feature sets at δ = 0.25 pp, including S5-S7, 22 cells",,
+50 and 100 % SoC (primary),287,"17 [8, 28]"
+"0, 50 and 100 % SoC",287,"21 [10, 33]"
+"25, 50, 75 and 100 % SoC",274 of 287,"27 [16, 39] (bounds 28-30)"
+all five SoC levels,274 of 287,"28 [17, 39] (bounds 30-31)"
